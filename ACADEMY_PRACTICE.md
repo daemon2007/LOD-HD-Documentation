@@ -1,6 +1,6 @@
 # Academy v25 practice setup
 
-> This page and its manifest describe the Academy v25 exercises of Studio v0.2-beta. Studio v0.3.1-beta bundles **Academy v26.1**, which carries its own setup guidance.
+> This page and its manifest describe the Academy v25 exercises of Studio v0.2-beta. LOD Character Studio v0.3.2-beta bundles **Academy v26.1**, which carries its own setup guidance.
 
 Open **Help Me** in Studio or use **F1** in the relevant editing panel. The embedded Academy opens in your browser and works offline. For browser-only study, extract `Academy-v25-Learner.zip` separately and open `index.html`. The learner archive matches the version included in Studio.
 

@@ -1,4 +1,27 @@
-# HD Pose Studio v0.3.1-beta
+# LOD HD Player v0.1.3-beta (Player Update)
+
+Published December 13, 2026 on **[Severed-Chains-HD v0.1.3-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.3-beta)**. It replaces v0.1.2-beta for playing.
+
+- **New HD models:** Urobolus in the Limestone Cave (cave scene and battle), cloaked Lloyd in field scenes at Hellena Prison and Indels Castle, Feyrbrand in the opening, Kongol as the enemy at Hoax, and Emperor Doel in the first form of the Black Castle battle.
+- **Installs side by side:** it uses its own folder, `%LOCALAPPDATA%\LOD HD Player Beta 0.1.3`, and leaves v0.1.2-beta and its saves alone. See [Install and Play](PLAYER_INSTALL.md) to copy saves and corrections.
+- **Unchanged:** the nine playable characters, their assets and the third-party libraries.
+- See [Known Limitations](KNOWN_LIMITATIONS.md) for the cases that still show original models.
+
+---
+
+# LOD Character Studio v0.3.2-beta
+
+Published December 9, 2026 on **[HD-Pose-Studio v0.3.2-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.3.2-beta)**. It replaces v0.3.1-beta. HD Pose Studio is now **LOD Character Studio**.
+
+- Import, calibrate, correct, package and activate custom **battle** models for all nine playable characters, several at once, keeping each character's built-in HD weapon. Custom **field** replacement remains Dart only.
+- **File → Character Replacements** enables, disables or restores each built-in model.
+- Studio finds a single running game by itself when you choose **Connect** in Live Game.
+- The companion installs beside earlier ones and copies your saves, packages, corrections and settings. See [First Steps](STUDIO_FIRST_STEPS.md#upgrading-from-v03-beta).
+- It was released with Player v0.1.2-beta as its HD asset source. Player v0.1.3-beta, published later, passed file and launch checks only.
+
+---
+
+# HD Pose Studio v0.3.1-beta (superseded)
 
 Published on **[HD-Pose-Studio v0.3.1-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.3.1-beta)**. It replaces v0.3-beta.
 

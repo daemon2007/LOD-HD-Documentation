@@ -4,13 +4,13 @@ Community participation is the heart of this beta—whether you are testing on y
 
 ## 1. Report a Bug or Hardware QA Result
 - **In-game rendering, setup, or Play HD issues:** Open an issue in **[Severed-Chains-HD](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/issues)**.
-- **HD Pose Studio UI, editing, or Live Game issues:** Open an issue in **[HD-Pose-Studio](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/issues)**.
+- **LOD Character Studio UI, editing, or Live Game issues:** Open an issue in **[HD-Pose-Studio](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/issues)**.
 - **Guide or Academy clarifications:** Open an issue or PR in **[LOD-HD-Documentation](https://github.com/LOD-HD-Remaster/LOD-HD-Documentation/issues)**.
 - Please include: Windows version, CPU & GPU, driver version, Java version (if applicable), the release ZIP SHA-256, and exact steps to reproduce. **Redact personal paths, credentials, and save identifiers.** Never upload original PS1 game files, ISOs, or saves.
 
 ## 2. Share a Battle Animation Correction (`.animcorr.json`)
 You don't need to write code to improve the remaster:
-1. Follow [Studio First Steps](STUDIO_FIRST_STEPS.md) and the [Battle Clip Library Policy](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/blob/main/BATTLE_CLIP_LIBRARY_POLICY.md) to edit an animation in **HD Pose Studio**.
+1. Follow [Studio First Steps](STUDIO_FIRST_STEPS.md) and the [Battle Clip Library Policy](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/blob/main/BATTLE_CLIP_LIBRARY_POLICY.md) to edit an animation in **LOD Character Studio**.
 2. Export your fix with **Export for the Game** (`.animcorr.json`) and test it in ordinary **Play HD** (`state/corrections/<character>/`).
 3. Open an **Animation Correction** issue in **[LOD-HD-Assets](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/issues)** with:
    - Character, animation name/slot, and before/after screenshot or short clip.
