@@ -1,4 +1,14 @@
-# LOD HD Player v0.1.4-beta (Latest Player Release)
+# LOD HD Player v0.1.5-beta (Latest Player Release)
+
+Published December 14, 2026 on **[LOD-HD-Player 0.1.5-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)**. It supersedes 0.1.4-beta.
+
+- **Fixed Update.cmd for daemon2007/LOD-HD-Player:** Updates the pinned updater URLs and latest.json so in-place Full-ZIP updates work after the repository move.
+- **Includes everything from 0.1.4-beta:** Built-in V3 Dart (battle + field + opening chase), all 9 playable HD characters, Urobolus, cloaked Lloyd, Feyrbrand, Hoax Kongol, Emperor Doel, managed side-by-side install (%LOCALAPPDATA%\LOD HD Player), and Play Native.cmd fallback.
+- **Upgrading from 0.1.4-beta:** Download LOD-HD-Player-v0.1.5-beta-win64.zip and run Setup.cmd once to upgrade in place; future releases can use Update.cmd.
+
+---
+
+# LOD HD Player v0.1.4-beta (superseded)
 
 Published December 14, 2026 on **[LOD-HD-Player 0.1.4-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.4-beta)**. It replaces 0.1.3-beta for playing.
 

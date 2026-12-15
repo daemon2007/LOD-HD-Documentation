@@ -1,6 +1,6 @@
-# Install and Play on Windows (`LOD HD Player v0.1.4-beta`)
+# Install and Play on Windows (`LOD HD Player v0.1.5-beta`)
 
-> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.1.4-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.4-beta)** and download [**`LOD-HD-Player-v0.1.4-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.4-beta/LOD-HD-Player-v0.1.4-beta-win64.zip) (`538.0 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play.
+> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.1.5-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)** and download [**`LOD-HD-Player-v0.1.5-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.5-beta/LOD-HD-Player-v0.1.5-beta-win64.zip) (`538.0 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play.
 
 ---
 
@@ -16,7 +16,7 @@
 
 ## 2. Install (4 Steps)
 
-1. **Unzip** `LOD-HD-Player-v0.1.4-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
+1. **Unzip** `LOD-HD-Player-v0.1.5-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
 2. **Double-click `Setup.cmd`** and answer the prompts to select:
    - Your official Severed Chains 3.0.0 folder
    - Java 25 (if not detected automatically)
@@ -32,14 +32,14 @@
 
 ## 3. Upgrading from `v0.1.3-beta` or `v0.1.2-beta`
 
-`v0.1.4-beta` installs cleanly into `%LOCALAPPDATA%\LOD HD Player`, side by side with older versions (your old install and saves are never modified).
+`v0.1.5-beta` installs cleanly into `%LOCALAPPDATA%\LOD HD Player`, side by side with older versions (your old install and saves are never modified).
 
-1. Run **`Setup.cmd`** from the `v0.1.4-beta` ZIP.
+1. Run **`Setup.cmd`** from the `v0.1.5-beta` ZIP.
 2. If Setup finds saves from `v0.1.3-beta` or `v0.1.2-beta`, it automatically offers to copy them — answer **`Y`** to copy.
 3. If Setup asks for game data, you can point it to your existing extracted `files` folder.
-4. **Optional (animation corrections):** Copy files from your old `state\corrections` folder into `%LOCALAPPDATA%\LOD HD Player\state\corrections`. *(Note: corrections made for the older Dart model do not apply to the new V3 Dart in `v0.1.4-beta`.)*
+4. **Optional (animation corrections):** Copy files from your old `state\corrections` folder into `%LOCALAPPDATA%\LOD HD Player\state\corrections`. *(Note: corrections made for the older Dart model do not apply to the new V3 Dart in `v0.1.5-beta`.)*
 
-> **Note on `Update.cmd` in `v0.1.4-beta`:** Because this repository moved to `daemon2007/LOD-HD-Player`, `Update.cmd` inside `v0.1.4-beta` points to the pre-move URL. To upgrade to a future release, download the new ZIP and run its `Setup.cmd`.
+> **Note on `Update.cmd` in `v0.1.5-beta`:** Because this repository moved to `daemon2007/LOD-HD-Player`, `Update.cmd` inside `v0.1.5-beta` points to the pre-move URL. To upgrade to a future release, download the new ZIP and run its `Setup.cmd`.
 
 ---
 
@@ -67,9 +67,9 @@ To reuse existing extracted game data, pass `-RetailFiles 'D:\Existing Local Dat
 
 ### Verify ZIP checksum
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.1.4-beta-win64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.1.5-beta-win64.zip'
 ```
-Compare against `LOD-HD-Player-v0.1.4-beta-SHA256SUMS.txt` (`57302fa4652e0cbba5eb581b87db3c42d15ac5368d558632afaa7f39a11cf8b2`).
+Compare against `LOD-HD-Player-v0.1.5-beta-SHA256SUMS.txt` (`a4a61835ca31fce75ff84e8cf19433b162e52ea8cf5fdf0aa29b86a1d6c8404a`).
 
 ### Manual save import
 ```powershell

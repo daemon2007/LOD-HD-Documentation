@@ -1,21 +1,21 @@
 # Known Limitations & Community Beta QA
 
-This is an initial **Community Beta** (Windows x64). **LOD HD Player `v0.1.4-beta`** and **LOD Character Studio `v0.3.2-beta`** were each checked on one existing Windows x64 machine; neither was tested on an entirely fresh Windows installation. Testing across diverse Windows setups, CPUs, GPUs, and drivers is part of **Community Beta QA**.
+This is an initial **Community Beta** (Windows x64). **LOD HD Player `v0.1.5-beta`** and **LOD Character Studio `v0.3.2-beta`** were each checked on one existing Windows x64 machine; neither was tested on an entirely fresh Windows installation. Testing across diverse Windows setups, CPUs, GPUs, and drivers is part of **Community Beta QA**.
 
 If you hit a setup, startup, or rendering issue, please open a bug report with your Windows build, CPU/GPU, driver version, install path, and exact steps.
 
-## LOD HD Player (`v0.1.4-beta`)
+## LOD HD Player (`v0.1.5-beta`)
 
 - **New built-in Dart model (V3):** Reviewed by the project owner in opening chase footage, but **not yet visually reviewed in battle or other field scenes**. Please report visual issues.
-- **Dragoon Dart:** Not yet exercised with `v0.1.4-beta`.
-- **Update.cmd in `v0.1.4-beta`:** Because this repository moved to `daemon2007/LOD-HD-Player`, `Update.cmd` inside `v0.1.4-beta` points to the pre-move URL and will reject redirects. Upgrade to future versions by downloading the new ZIP and running `Setup.cmd`.
+- **Dragoon Dart:** Not yet exercised with `v0.1.5-beta`.
+- **Update.cmd in `v0.1.5-beta`:** Because this repository moved to `daemon2007/LOD-HD-Player`, `Update.cmd` inside `v0.1.5-beta` points to the pre-move URL and will reject redirects. Upgrade to future versions by downloading the new ZIP and running `Setup.cmd`.
 - **Native fallbacks by design:** HD models cover the **9 playable characters** in supported overworld scenes and normal battles, plus **Urobolus**, **cloaked Lloyd** (Hellena & Indels Castle), **Feyrbrand** (opening), **Kongol at Hoax**, and **Emperor Doel** (first form in Black Castle). **Dragoon forms**, **scripted native battle cinematics**, **other enemies**, and certain unsupported story/costume variants intentionally fall back to native PS1 models.
 - **Known scene limits:**
   - **Urobolus:** Tail passes through the cave wall as it emerges from the opening.
   - **Kongol at Hoax:** During the finishing cinematic, the model and axe briefly switch to original PS1 models.
   - **Emperor Doel:** The figure standing in the throne room before the fight, one special attack effect, and his Dragoon form use original models.
 - **Folder names with non-English letters:** The launcher uses Windows short (8.3) names for non-ASCII temp/account paths; this does not work on drives where 8.3 names are disabled.
-- **Rough animations & beta polish:** Some movements and combat poses are still rough. You can fix and share individual battle animations using **LOD Character Studio** and install community `.animcorr.json` files into `state/corrections` (see [Install Community Animation Fixes](PLAYER_CORRECTION_ACTIVATION_GUIDE.md)). *(Corrections made for the older V2 Dart do not apply to V3 Dart in `v0.1.4-beta`.)*
+- **Rough animations & beta polish:** Some movements and combat poses are still rough. You can fix and share individual battle animations using **LOD Character Studio** and install community `.animcorr.json` files into `state/corrections` (see [Install Community Animation Fixes](PLAYER_CORRECTION_ACTIVATION_GUIDE.md)). *(Corrections made for the older V2 Dart do not apply to V3 Dart in `v0.1.5-beta`.)*
 - **Strict retail data verification:** Setup verifies an exact NTSC-U version-5 retail profile (`114,307` files). Use your own 4 original NTSC-U `.bin` disc images or a matching extraction.
 - **Native rollback:** Launching `Play Native.cmd` always restores unmodified native PS1 models and ignores all user animation corrections.
 
@@ -23,7 +23,7 @@ If you hit a setup, startup, or rendering issue, please open a bug report with y
 
 - Custom **battle** character import and in-game replacement work for all nine playable characters. Custom **field** replacement is for **Dart only**.
 - Shana and Miranda require eight specific hand and finger joints for the bow; a model without them can be imported but not activated.
-- **Companion HD mode:** Built and qualified with Player `v0.1.2-beta`; [`v0.1.3-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.3-beta) passed file and launch checks; **`v0.1.4-beta` has not yet been tested** with Studio `v0.3.2-beta` (and Studio's Dart preview still shows the previous Dart model).
+- **Companion HD mode:** Built and qualified with Player `v0.1.2-beta`; [`v0.1.3-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.3-beta) passed file and launch checks; **`v0.1.5-beta` has not yet been tested** with Studio `v0.3.2-beta` (and Studio's Dart preview still shows the previous Dart model).
 - Enemy/story models added in `v0.1.3-beta` do not appear in the `v0.3.2-beta` companion's own game.
 - Extract the Studio Starter Assets before first launch. Install Studio into a plain ASCII path.
 - Native previews approximate PS1 rendering. Shana and Miranda support body-joint corrections only.
