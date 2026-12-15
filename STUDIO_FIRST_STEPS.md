@@ -1,35 +1,54 @@
 # First Steps in LOD Character Studio (`v0.3.2-beta`)
 
-Install into a new folder; no previous Studio is needed. **[LOD HD Player `v0.1.3-beta`](PLAYER_INSTALL.md)** is for playing. LOD Character Studio (formerly HD Pose Studio) is for inspecting actors, editing animations and importing your own **battle** models for any of the nine playable characters. Custom **field** replacement is Dart only.
+> **Just want to play the HD game?** Use [**LOD HD Player (`v0.1.4-beta`)**](PLAYER_INSTALL.md) instead.
 
-## Studio
+**LOD Character Studio** (formerly HD Pose Studio) lets you inspect native PS1 actors, edit HD animations, and import custom rigged 3D **battle** models for **all nine playable characters** (Dart, Lavitz, Shana, Rose, Haschel, Albert, Meru, Kongol, and Miranda). Custom **field** replacement is currently **Dart only** (`v0.3.3` will expand field import to all nine).
 
-1. Download `LOD-Character-Studio-v0.3.2-beta-win64.zip` from **[v0.3.2-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.3.2-beta)** and `M3-4B1_STUDIO_STARTER_ASSETS.zip` from **[LOD-HD-Assets](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases/tag/v0.1.0-beta)**.
-2. Unzip Studio into a writable folder with a plain (ASCII) path, not over an older Studio, into Program Files or into a game folder.
-3. Extract the Starter Assets into the folder that contains `LOD Character Studio.exe`.
-4. Run `Launch Studio.cmd` and enter your extracted NTSC-U `files` folder (it contains `SCUS_944.91`). An empty answer opens Studio for offline editing only. Java is bundled; the app is unsigned.
-5. Press **F1** for the Academy lesson on the current panel.
+No previous Studio installation is required.
 
-## Companion game (to play your changes)
+---
 
-You need `LOD-Character-Studio-v0.3.2-beta-companion-win64.zip`, Windows x64 Java 25, your extracted `files` folder or four disc images, the official Severed Chains 3.0.0 Windows x64 folder and, for HD, an installed **[LOD HD Player `v0.1.3-beta`](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.3-beta)**. This companion was built and qualified with Player v0.1.2-beta; with v0.1.3-beta it passed file and launch checks.
+## Part 1: Install Studio (Standalone — No Player Needed)
 
-1. Unzip and run `Setup.cmd`. When it asks for the Player, enter `%LOCALAPPDATA%\LOD HD Player Beta 0.1.3\runtime`. If it offers a v0.1.2-beta installation instead, type the new path rather than pressing Enter.
-2. It installs to `%LOCALAPPDATA%\LOD HD Studio Companion 0.3.2` and does not change your Player. Use `Play HD.cmd`, `Play Native.cmd` or `Live Game.cmd`.
-3. Studio finds a companion in its default folder by itself. If you installed it elsewhere, choose its `state` folder in the Package tab, then **File → Set Game Corrections Folder…**.
-4. Use **File → Character Replacements** to enable, disable or restore the built-in models.
+*Java is bundled inside Studio.*
 
-[Live Game](LIVE_GAME.md) · [Known Limitations](KNOWN_LIMITATIONS.md)
+1. **Download two ZIPs:**
+   - [**`LOD-Character-Studio-v0.3.2-beta-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.2-beta/LOD-Character-Studio-v0.3.2-beta-win64.zip) (`61.9 MiB`) from [LOD-Studio `v0.3.2-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.2-beta)
+   - [**`M3-4B1_STUDIO_STARTER_ASSETS.zip`**](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip) (`43.7 MiB`) from [LOD-HD-Assets `v0.1.0-beta`](https://github.com/daemon2007/LOD-HD-Assets/releases/tag/v0.1.0-beta)
+2. **Unzip Studio** into a new, writable folder with a simple path (for example, `C:\Tools\LOD-Character-Studio` — do not unzip over an older Studio, into `Program Files`, or into a game folder).
+3. **Unzip Starter Assets** into the **same folder** containing `LOD Character Studio.exe`.
+4. **Launch:** Double-click **`Launch Studio.cmd`** and select your extracted NTSC-U game `files` folder (the folder containing `SCUS_944.91`). *(Leave blank to open Studio for offline editing only.)*
+   - *Windows SmartScreen:* Beta binaries are unsigned. If Windows prompts, click **More info → Run anyway**.
+5. **Press `F1`** on any panel to open the built-in **Interactive Academy** lesson.
+
+---
+
+<a id="companion-game-to-play-your-changes"></a>
+
+## Part 2: Companion Game (Optional — Play Your Changes In-Game)
+
+You need:
+- [**`LOD-Character-Studio-v0.3.2-beta-companion-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.2-beta/LOD-Character-Studio-v0.3.2-beta-companion-win64.zip) (`109.6 MiB`)
+- Windows x64 **[Java 25](https://docs.aws.amazon.com/corretto/latest/corretto-25-ug/downloads-list.html)**, official **[Severed Chains 3.0.0 (Windows x64)](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/tag/release-3.0.0)**, and your NTSC-U `files` folder or four `.bin` disc images.
+- **For HD mode in the Companion:** Companion `v0.3.2-beta` was built and qualified with Player `v0.1.2-beta` and passed file/launch checks with [`LOD HD Player v0.1.3-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.3-beta) (enter `%LOCALAPPDATA%\LOD HD Player Beta 0.1.3\runtime` if Setup prompts for a Player path). It has **not** yet been tested with `Player v0.1.4-beta` (Studio `v0.3.3` will align with the latest Player). Without a Player configured, the Companion runs in Native mode.
+
+**Install & wire up:**
+1. Unzip the Companion ZIP into its own folder and double-click **`Setup.cmd`**. It installs to `%LOCALAPPDATA%\LOD HD Studio Companion 0.3.2` without modifying your Player.
+2. Launch with **`Play HD.cmd`**, **`Play Native.cmd`**, or **`Live Game.cmd`**.
+3. Studio automatically finds a Companion in its default folder. *(If you installed elsewhere, select its `state` folder in the Package tab and in **File → Set Game Corrections Folder…**.)*
+4. Use **File → Character Replacements** to enable, disable, or restore built-in models anytime.
+
+[Live Game Guide](LIVE_GAME.md) · [Known Limitations](KNOWN_LIMITATIONS.md)
+
+---
 
 <a id="upgrading-from-v03-beta"></a>
 
-## Upgrading from v0.3.1-beta or v0.3-beta
+## Upgrading from `v0.3.1-beta` or `v0.3-beta`
 
-1. Close both Studio versions and the game.
-2. Unzip Studio v0.3.2 into a new folder and extract the Starter Assets into it.
-3. Copy (do not move) `state` and `library\pose-studio\outputs` (if present) from the old Studio folder into the same places in the new one.
-4. Run the new companion's `Setup.cmd`. It copies your saves, packages, corrections and settings and leaves the old companion untouched.
-5. If copied settings still point to an older folder, choose the new companion's `state` folder again in the Package tab and in **File → Set Game Corrections Folder…**.
-6. If a project made with an imported character reports that no compatible rig was found, open that character in Studio first, then the project.
-
-Keep the old folders until the new ones open your projects.
+1. Close Studio and any running game.
+2. Unzip Studio `v0.3.2-beta` into a **new** folder and extract `M3-4B1_STUDIO_STARTER_ASSETS.zip` into it.
+3. Copy (do not move) `state` and `library\pose-studio\outputs` (if present) from your old Studio folder into the new one.
+4. Run `Setup.cmd` from the new `v0.3.2-beta` Companion. It installs side by side and copies your saves, packages, corrections, and settings while leaving your old Companion untouched.
+5. If copied settings still point to an older folder, re-select the new Companion's `state` folder in the Package tab and in **File → Set Game Corrections Folder…**.
+6. If an imported-character project reports no compatible rig, open that imported character in Studio first, then open the project.

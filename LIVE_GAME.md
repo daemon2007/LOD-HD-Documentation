@@ -20,4 +20,4 @@ Type your real folder in place of `%LOCALAPPDATA%`. The file holds a short-lived
 - Native actor inspection: live party, NPC and enemy instances, textured preview, skeleton and native animations.
 - Previewing supported HD animation corrections and restoring the game baseline.
 
-Live preview editing was checked against a running game on imported Lavitz and Shana. Arbitrary NPC or enemy replacement is not supported. Instructions for an earlier release are with [v0.2-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.2-beta).
+Live preview editing was checked against a running game on imported Lavitz and Shana. Arbitrary NPC or enemy replacement is not supported. Instructions for an earlier release are with [v0.2-beta](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.2-beta).

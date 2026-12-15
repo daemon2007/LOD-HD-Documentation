@@ -1,6 +1,6 @@
 # Install a battle correction in Play HD
 
-Use a compatible `.animcorr.json` export with the M3-4B.2 Player candidate. Open the installed game folder and create `state/corrections` if necessary. Place the file directly in `corrections` or in the matching character folder, for example `state/corrections/albert`. Start **Play HD** normally and reach the animation in your campaign. The normal launcher runs without a Studio connection.
+Use a compatible `.animcorr.json` export with LOD HD Player. Open the installed game folder and create `state/corrections` if necessary. Place the file directly in `corrections` or in the matching character folder, for example `state/corrections/albert`. Start **Play HD** normally and reach the animation in your campaign. The normal launcher runs without a Studio connection.
 
 Studio users can point **File → Set Game Corrections Folder** at this directory. **Export for the Game** suggests a filename that identifies the character and animation. Keep your `.animproj.json` separately so you can resume editing. Close the game before restarting with an updated export.
 

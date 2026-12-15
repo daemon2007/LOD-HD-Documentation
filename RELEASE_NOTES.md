@@ -1,6 +1,17 @@
-# LOD HD Player v0.1.3-beta (Player Update)
+# LOD HD Player v0.1.4-beta (Latest Player Release)
 
-Published December 13, 2026 on **[Severed-Chains-HD v0.1.3-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.3-beta)**. It replaces v0.1.2-beta for playing.
+Published December 14, 2026 on **[LOD-HD-Player 0.1.4-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.4-beta)**. It replaces 0.1.3-beta for playing.
+
+- **New built-in Dart model (V3):** Replaces Dart in battle and field scenes, including the Feyrbrand chase in the opening. Play Native.cmd still shows original PS1 models.
+- **Side-by-side install & save copy:** Installs by default to %LOCALAPPDATA%\LOD HD Player and automatically offers to copy saves from 0.1.3-beta or 0.1.2-beta (Y).
+- **Note on Update.cmd:** Because this repository moved to daemon2007/LOD-HD-Player, Update.cmd inside 0.1.4-beta points to the pre-move URL; upgrade to future versions by downloading the new ZIP and running Setup.cmd.
+- See [Install and Play](PLAYER_INSTALL.md) and [Known Limitations](KNOWN_LIMITATIONS.md).
+
+---
+
+# LOD HD Player v0.1.3-beta (superseded)
+
+Published December 13, 2026 on **[LOD-HD-Player v0.1.3-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.3-beta)**. It replaces v0.1.2-beta for playing.
 
 - **New HD models:** Urobolus in the Limestone Cave (cave scene and battle), cloaked Lloyd in field scenes at Hellena Prison and Indels Castle, Feyrbrand in the opening, Kongol as the enemy at Hoax, and Emperor Doel in the first form of the Black Castle battle.
 - **Installs side by side:** it uses its own folder, `%LOCALAPPDATA%\LOD HD Player Beta 0.1.3`, and leaves v0.1.2-beta and its saves alone. See [Install and Play](PLAYER_INSTALL.md) to copy saves and corrections.
@@ -11,7 +22,7 @@ Published December 13, 2026 on **[Severed-Chains-HD v0.1.3-beta](https://github.
 
 # LOD Character Studio v0.3.2-beta
 
-Published December 9, 2026 on **[HD-Pose-Studio v0.3.2-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.3.2-beta)**. It replaces v0.3.1-beta. HD Pose Studio is now **LOD Character Studio**.
+Published December 9, 2026 on **[LOD-Studio v0.3.2-beta](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.2-beta)**. It replaces v0.3.1-beta. HD Pose Studio is now **LOD Character Studio**.
 
 - Import, calibrate, correct, package and activate custom **battle** models for all nine playable characters, several at once, keeping each character's built-in HD weapon. Custom **field** replacement remains Dart only.
 - **File → Character Replacements** enables, disables or restores each built-in model.
@@ -23,9 +34,9 @@ Published December 9, 2026 on **[HD-Pose-Studio v0.3.2-beta](https://github.com/
 
 # HD Pose Studio v0.3.1-beta (superseded)
 
-Published on **[HD-Pose-Studio v0.3.1-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.3.1-beta)**. It replaces v0.3-beta.
+Published on **[LOD-Studio v0.3.1-beta](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.1-beta)**. It replaces v0.3-beta.
 
-- HD in the companion now uses the current **[Player v0.1.2-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta)**. v0.3-beta asked for the superseded v0.1.0-beta, which you no longer need.
+- HD in the companion now uses the current **[Player v0.1.2-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.2-beta)**. v0.3-beta asked for the superseded v0.1.0-beta, which you no longer need.
 - The companion installs beside the v0.3 one and copies your saves, packages, corrections and settings. See [First Steps](STUDIO_FIRST_STEPS.md#upgrading-from-v03-beta).
 - The companion carries third-party notices, with source for its LGPL, AGPL and GPL-with-exception libraries as a separate download. Academy v26.1 updates the setup passages.
 
@@ -33,18 +44,18 @@ Published on **[HD-Pose-Studio v0.3.1-beta](https://github.com/LOD-HD-Remaster/H
 
 # HD Pose Studio v0.3-beta (superseded)
 
-Published on **[HD-Pose-Studio v0.3-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.3-beta)** with Interactive Academy v26 and a companion game runtime.
+Published on **[LOD-Studio v0.3-beta](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3-beta)** with Interactive Academy v26 and a companion game runtime.
 
 - Import your own rigged model for **Dart only** (battle normal form or standing field form), calibrate it and replace Dart in the game, with roll back.
 - Package your corrections, safer Auto Key and draft handling, and a simpler inspector layout.
-- HD in the companion needs **[Player v0.1.0-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.0-beta)** assets. Live Game is connected [by hand](LIVE_GAME.md).
+- HD in the companion needs **[Player v0.1.0-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.0-beta)** assets. Live Game is connected [by hand](LIVE_GAME.md).
 - Not checked: battle gameplay on this release, visual quality, an unaided run by a new user, and independent browser verification of the Academy. See [Known Limitations](KNOWN_LIMITATIONS.md).
 
 ---
 
 # HD Pose Studio v0.2-beta (Studio & Native Actor Explorer Update)
 
-Published on **[HD-Pose-Studio v0.2-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.2-beta)** (owner-accepted for public community beta). **No previous Studio version is required.**
+Published on **[LOD-Studio v0.2-beta](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.2-beta)** (owner-accepted for public community beta). **No previous Studio version is required.**
 
 - **LOD HD Player `v0.1.2-beta`** remains the release for playing the existing HD remaster (`Severed-Chains-HD v0.1.2-beta`).
 - **HD Pose Studio `v0.2-beta`** adds **Native Actor Explorer** alongside existing supported HD animation authoring:
@@ -62,7 +73,7 @@ Published on **[HD-Pose-Studio v0.2-beta](https://github.com/LOD-HD-Remaster/HD-
 
 # LOD HD Player v0.1.2-beta (Player Update)
 
-Supersedes `v0.1.0-beta` for the **Windows Player** runtime (`LOD-HD-Player-v0.1.2-beta-win64.zip`, [Severed-Chains-HD v0.1.2-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta)).
+Supersedes `v0.1.0-beta` for the **Windows Player** runtime (`LOD-HD-Player-v0.1.2-beta-win64.zip`, [LOD-HD-Player v0.1.2-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.2-beta)).
 
 - **Installer & usability fixes:** Native **Windows PowerShell 5.1** support (no PowerShell 7 required), improved **Java 25** detection/reuse, four-disc `.bin` or verified version-5 `files` intake, **Unicode** path handling, `Repair`, `Uninstall`, and explicit `-Action ImportSave` / `-Action ExportSave` save transfer when installing alongside `v0.1.0-beta`.
 - **Weapon manifest & metadata integrity fixes:** Repaired sibling `manifest.json` SHA-256 digests (`p197`, `p201`, `p205`, `p209`) in the packaged runtime catalog and sanitized distribution metadata.
