@@ -1,6 +1,6 @@
-# Live Game (`v0.3.2-beta`)
+# Live Game (`v0.3.3-beta`)
 
-Live Game connects LOD Character Studio to the **v0.3.2 companion game runtime** on this computer only. The standalone Player does not offer this. Set the companion up first: [First Steps](STUDIO_FIRST_STEPS.md#companion-game-to-play-your-changes).
+Live Game connects LOD Character Studio to the **v0.3.3 companion game runtime** on this computer only. The standalone Player does not offer this. Set the companion up first: [First Steps](STUDIO_FIRST_STEPS.md#companion-game-to-play-your-changes).
 
 ## Connect
 
@@ -10,7 +10,7 @@ Live Game connects LOD Character Studio to the **v0.3.2 companion game runtime**
 **If Studio does not find the game:** set View to **Advanced**, expand **Live Game diagnostics** in the **Live Game** tab, paste the full path of this file into **Session file (optional)**, press Enter, then choose **Connect**:
 
 ```
-%LOCALAPPDATA%\LOD HD Studio Companion 0.3.2\state\.launch\live-session.json
+%LOCALAPPDATA%\LOD HD Studio Companion 0.3.3\state\.launch\live-session.json
 ```
 
 Type your real folder in place of `%LOCALAPPDATA%`. The file holds a short-lived credential; keep it private.

@@ -1,6 +1,6 @@
 # Known Limitations & Community Beta QA
 
-This is an initial **Community Beta** (Windows x64). **LOD HD Player `v0.1.5-beta`** and **LOD Character Studio `v0.3.2-beta`** were each checked on one existing Windows x64 machine; neither was tested on an entirely fresh Windows installation. Testing across diverse Windows setups, CPUs, GPUs, and drivers is part of **Community Beta QA**.
+This is an initial **Community Beta** (Windows x64). **LOD HD Player `v0.1.5-beta`** and **LOD Character Studio `v0.3.3-beta`** were each checked on one existing Windows x64 machine; neither was tested on an entirely fresh Windows installation. Testing across diverse Windows setups, CPUs, GPUs, and drivers is part of **Community Beta QA**.
 
 If you hit a setup, startup, or rendering issue, please open a bug report with your Windows build, CPU/GPU, driver version, install path, and exact steps.
 
@@ -19,15 +19,16 @@ If you hit a setup, startup, or rendering issue, please open a bug report with y
 - **Strict retail data verification:** Setup verifies an exact NTSC-U version-5 retail profile (`114,307` files). Use your own 4 original NTSC-U `.bin` disc images or a matching extraction.
 - **Native rollback:** Launching `Play Native.cmd` always restores unmodified native PS1 models and ignores all user animation corrections.
 
-## LOD Character Studio (`v0.3.2-beta`)
+## LOD Character Studio (`v0.3.3-beta`)
 
-- Custom **battle** character import and in-game replacement work for all nine playable characters. Custom **field** replacement is for **Dart only**.
-- Shana and Miranda require eight specific hand and finger joints for the bow; a model without them can be imported but not activated.
-- **Companion HD mode:** Built and qualified with Player `v0.1.2-beta`; [`v0.1.3-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.3-beta) passed file and launch checks; **`v0.1.5-beta` has not yet been tested** with Studio `v0.3.2-beta` (and Studio's Dart preview still shows the previous Dart model).
-- Enemy/story models added in `v0.1.3-beta` do not appear in the `v0.3.2-beta` companion's own game.
+- Custom **battle AND outside-battle (field)** character import and in-game replacement work for all nine playable characters (weapons and wings stay the game's own; prisoner Albert, the King, and cloaked Lloyd are not covered).
+- Non-Dart outside-battle field replacements have limited in-game testing so far.
+- Shana and Miranda require `LeftForeArm`, `LeftHand`, and `RightHand`; finger joints are optional (open hand by default, configurable in the Package tab).
+- **Companion HD mode:** Paired with **[LOD HD Player `v0.1.5-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)** (`%LOCALAPPDATA%\LOD HD Player\runtime`); older Player versions (`v0.1.3-beta` and earlier) are refused.
 - Extract the Studio Starter Assets before first launch. Install Studio into a plain ASCII path.
 - Native previews approximate PS1 rendering. Shana and Miranda support body-joint corrections only.
 - Original-game-derived battle timelines are not hosted; generate them locally ([policy](https://github.com/daemon2007/LOD-HD-Assets/blob/main/BATTLE_CLIP_LIBRARY_POLICY.md)).
+- **Interactive Academy v26.1** ships unchanged (still refers to `HD Pose Studio`, `Player v0.1.2-beta`, and `Dart only` for field models). Follow [Studio First Steps](STUDIO_FIRST_STEPS.md) and `HOW-TO-USE.txt` for `v0.3.3-beta`.
 
 ## What was and was not checked (Studio `v0.3.2-beta`)
 

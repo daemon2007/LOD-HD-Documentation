@@ -1,3 +1,14 @@
+# LOD Character Studio v0.3.3-beta (Latest Studio Release)
+
+Published December 14, 2026 on **[LOD-Studio `v0.3.3-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta)**. It supersedes `v0.3.2-beta`.
+
+- **Outside-battle (field) replacement for all nine playable characters** (alongside 9-character battle replacement; weapons and wings stay the game's own).
+- **Aligned with LOD HD Player `v0.1.5-beta`:** Companion auto-detects `%LOCALAPPDATA%\LOD HD Player\runtime`, carries V3 Dart and Cut 703 chase coverage, and refuses older Player versions (`v0.1.3-beta` and earlier).
+- **Import & UX polish:** Early bow-joint checking, optional finger joints for Shana/Miranda (open-hand setting), wrapper-node skins accepted, separated In-battle / Outside-battle Character Replacements, wrapped tooltips, Beginner strength slider, clean missing-assets setup prompt, and custom Companion folder discovery.
+- **Interactive Academy v26.1** ships unchanged; follow `HOW-TO-USE.txt` and [Studio First Steps](STUDIO_FIRST_STEPS.md) for `v0.3.3-beta`.
+
+---
+
 # LOD HD Player v0.1.5-beta (Latest Player Release)
 
 Published December 14, 2026 on **[LOD-HD-Player 0.1.5-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)**. It supersedes 0.1.4-beta.

@@ -88,4 +88,4 @@ Compare against `LOD-HD-Player-v0.1.5-beta-SHA256SUMS.txt` (`a4a61835ca31fce75ff
 
 ---
 
-[Install Community Animation Fixes](PLAYER_CORRECTION_ACTIVATION_GUIDE.md) · [Known Limitations](KNOWN_LIMITATIONS.md) · [LOD Character Studio (`v0.3.2-beta`)](STUDIO_FIRST_STEPS.md)
+[Install Community Animation Fixes](PLAYER_CORRECTION_ACTIVATION_GUIDE.md) · [Known Limitations](KNOWN_LIMITATIONS.md) · [LOD Character Studio (`v0.3.3-beta`)](STUDIO_FIRST_STEPS.md)
