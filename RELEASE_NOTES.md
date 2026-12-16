@@ -1,4 +1,30 @@
-# LOD Character Studio v0.3.3-beta (Latest Studio Release)
+# LOD Character Studio v0.4.0-beta (Latest Studio Release)
+
+Published December 16, 2026 on **[LOD-Studio `v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta)**. It supersedes `v0.3.3-beta`.
+
+- **Updated battle calibration (`12B.1-8`) & outside-battle hands:** Fixes tested wrist twist, finger-curl direction, and weapon-grip alignment across the nine playable character rigs and fixtures; aligns elongated outside-battle hands along the forearm and relaxes Meru's idle fingers. *(Existing imports keep their old calibration until recalibrated or reimported.)*
+- **Default walk & run motion corrections shared with Player:** Corrects Kongol's backwards unarmed walk wrist, Rose's inward right knee and foot, and Dart's open sword hand by default (your saved corrections still take priority).
+- **Custom battle weapons and animated bows:** Import custom weapon models, adjust grip placement, and use them in-game — including animated bowstrings for bow characters.
+- **Animation diagnostics & single-clip safe-fix preview:** Highlights likely animation defects and previews safe fixes for one clip with undo. Batch auto-fix across many clips and NPC replacement are not in this release.
+- **Interactive Academy v27:** Updated for `LOD Character Studio v0.4.0-beta`, all nine characters, custom battle weapons/bows, and `Player v0.1.6-beta`, with nine new `v0.4.0` screenshots (four pictures remain from `v0.3`).
+- **Paired with LOD HD Player `v0.1.6-beta`:** Companion installs to `%LOCALAPPDATA%\LOD HD Studio Companion 0.4.0`, copies user data from `v0.3.3`–`v0.3`, accepts `Player v0.1.6-beta`, and refuses `v0.1.5-beta` and earlier.
+- **Known limits:** Safe-fix Apply was not exercised on screen, live preview of a battle correction was not exercised in the packaged `v0.4.0` smoke, 3 `FilesystemPrivilege` symlink tests were skipped on the qualification host, 4 Academy v27 pictures remain from `v0.3`, and two Diagnostics Stage 2 follow-ups are deferred to the next release. See [Known Limitations](KNOWN_LIMITATIONS.md).
+
+---
+
+# LOD HD Player v0.1.6-beta (Latest Player Release)
+
+Published December 16, 2026 on **[LOD-HD-Player `v0.1.6-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.6-beta)**. It supersedes `v0.1.5-beta`.
+
+- **Recalibrated battle models for all nine playable characters (`12B.1-8`):** Fixes long-standing wrist, hand, finger, and weapon-grip alignment issues across the party, plus Kongol's battle face-weight fix.
+- **Improved outside-battle (field) models & default walk/run fixes:** Straighter unarmed hands across all nine heroes, relaxed Meru idle fingers, Kongol unarmed walk wrist fix, Rose walk/run right knee/foot fix, and Dart outside-battle sword grip fix. Unarmed outside-battle forms for the eight non-Dart heroes now follow native animations.
+- **Custom battle weapons and bows:** Supports custom battle weapons and animated bows packaged in [LOD Character Studio `v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta).
+- **Updating:** From `v0.1.5-beta`, run `Update.cmd` in your existing install (verified live against GitHub). **`v0.1.4-beta` and earlier cannot update themselves** — download `v0.1.6-beta` and run `Setup.cmd`. Pose corrections saved against earlier built-in models no longer load and must be redone.
+- **Known limits:** Kongol's stomach armor can break slightly in some battle poses, extreme poses can leave a small under-chin crease, unarmed field Miranda was not reached in live review, and Dragoon Dart remains unexercised on V3. See [Known Limitations](KNOWN_LIMITATIONS.md).
+
+---
+
+# LOD Character Studio v0.3.3-beta (superseded)
 
 Published December 14, 2026 on **[LOD-Studio `v0.3.3-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta)**. It supersedes `v0.3.2-beta`.
 
@@ -9,7 +35,7 @@ Published December 14, 2026 on **[LOD-Studio `v0.3.3-beta`](https://github.com/d
 
 ---
 
-# LOD HD Player v0.1.5-beta (Latest Player Release)
+# LOD HD Player v0.1.5-beta (superseded)
 
 Published December 14, 2026 on **[LOD-HD-Player 0.1.5-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)**. It supersedes 0.1.4-beta.
 

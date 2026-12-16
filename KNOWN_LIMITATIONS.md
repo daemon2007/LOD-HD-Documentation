@@ -1,50 +1,43 @@
 # Known Limitations & Community Beta QA
 
-This is an initial **Community Beta** (Windows x64). **LOD HD Player `v0.1.5-beta`** and **LOD Character Studio `v0.3.3-beta`** were each checked on one existing Windows x64 machine; neither was tested on an entirely fresh Windows installation. Testing across diverse Windows setups, CPUs, GPUs, and drivers is part of **Community Beta QA**.
+This is an initial **Community Beta** (Windows x64). **LOD HD Player `v0.1.6-beta`** and **LOD Character Studio `v0.4.0-beta`** (formerly HD Pose Studio) were each checked on one existing Windows x64 machine; neither was tested on an entirely fresh Windows installation. Testing across diverse Windows setups, CPUs, GPUs, and drivers is part of **Community Beta QA**.
 
 If you hit a setup, startup, or rendering issue, please open a bug report with your Windows build, CPU/GPU, driver version, install path, and exact steps.
 
-## LOD HD Player (`v0.1.5-beta`)
+## LOD HD Player (`v0.1.6-beta`)
 
-- **New built-in Dart model (V3):** Reviewed by the project owner in opening chase footage, but **not yet visually reviewed in battle or other field scenes**. Please report visual issues.
-- **Dragoon Dart:** Not yet exercised with `v0.1.5-beta`.
-- **Update.cmd in `v0.1.5-beta`:** Because this repository moved to `daemon2007/LOD-HD-Player`, `Update.cmd` inside `v0.1.5-beta` points to the pre-move URL and will reject redirects. Upgrade to future versions by downloading the new ZIP and running `Setup.cmd`.
+- **Kongol battle armor & chin crease:** Kongol's stomach armor can break slightly in some battle poses, and some extreme poses leave a small crease under Kongol's chin.
+- **Unverified or unexercised cases:** Unarmed field **Miranda** was not reached during live review (unverified in-game); **Dragoon Dart** remains unexercised on V3.
+- **Unarmed outside-battle motion changes:** Outside battle, the eight characters besides Dart now follow the game's own native animations when unarmed (earlier hand-made idle, walk/run, and turn overrides no longer play on those forms). Armed forms and Meru's winged form look and move as before, so a character can move slightly differently when switching between armed and unarmed forms.
+- **Earlier saved pose corrections:** Pose corrections saved against earlier built-in models no longer load in `v0.1.6-beta`; re-create them on the updated models if needed. Game saves are unaffected.
+- **Updating from an earlier beta:** `v0.1.5-beta` can upgrade to `v0.1.6-beta` in place using `Update.cmd` (verified live against GitHub). **`v0.1.4-beta` and earlier cannot update themselves**; download `v0.1.6-beta` and run `Setup.cmd`.
 - **Native fallbacks by design:** HD models cover the **9 playable characters** in supported overworld scenes and normal battles, plus **Urobolus**, **cloaked Lloyd** (Hellena & Indels Castle), **Feyrbrand** (opening), **Kongol at Hoax**, and **Emperor Doel** (first form in Black Castle). **Dragoon forms**, **scripted native battle cinematics**, **other enemies**, and certain unsupported story/costume variants intentionally fall back to native PS1 models.
 - **Known scene limits:**
   - **Urobolus:** Tail passes through the cave wall as it emerges from the opening.
   - **Kongol at Hoax:** During the finishing cinematic, the model and axe briefly switch to original PS1 models.
   - **Emperor Doel:** The figure standing in the throne room before the fight, one special attack effect, and his Dragoon form use original models.
 - **Folder names with non-English letters:** The launcher uses Windows short (8.3) names for non-ASCII temp/account paths; this does not work on drives where 8.3 names are disabled.
-- **Rough animations & beta polish:** Some movements and combat poses are still rough. You can fix and share individual battle animations using **LOD Character Studio** and install community `.animcorr.json` files into `state/corrections` (see [Install Community Animation Fixes](PLAYER_CORRECTION_ACTIVATION_GUIDE.md)). *(Corrections made for the older V2 Dart do not apply to V3 Dart in `v0.1.5-beta`.)*
+- **Qualification host limit:** 1 host-limited Windows file-symlink test is skipped on the build host (`releaseInfrastructureTest`: 52 passed, 0 failed, 1 skipped).
 - **Strict retail data verification:** Setup verifies an exact NTSC-U version-5 retail profile (`114,307` files). Use your own 4 original NTSC-U `.bin` disc images or a matching extraction.
 - **Native rollback:** Launching `Play Native.cmd` always restores unmodified native PS1 models and ignores all user animation corrections.
 
-## LOD Character Studio (`v0.3.3-beta`)
+## LOD Character Studio (`v0.4.0-beta`)
 
-- Custom **battle AND outside-battle (field)** character import and in-game replacement work for all nine playable characters (weapons and wings stay the game's own; prisoner Albert, the King, and cloaked Lloyd are not covered).
-- Non-Dart outside-battle field replacements have limited in-game testing so far.
-- Shana and Miranda require `LeftForeArm`, `LeftHand`, and `RightHand`; finger joints are optional (open hand by default, configurable in the Package tab).
-- **Companion HD mode:** Paired with **[LOD HD Player `v0.1.5-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)** (`%LOCALAPPDATA%\LOD HD Player\runtime`); older Player versions (`v0.1.3-beta` and earlier) are refused.
-- Extract the Studio Starter Assets before first launch. Install Studio into a plain ASCII path.
-- Native previews approximate PS1 rendering. Shana and Miranda support body-joint corrections only.
-- Original-game-derived battle timelines are not hosted; generate them locally ([policy](https://github.com/daemon2007/LOD-HD-Assets/blob/main/BATTLE_CLIP_LIBRARY_POLICY.md)).
-- **Interactive Academy v26.1** ships unchanged (still refers to `HD Pose Studio`, `Player v0.1.2-beta`, and `Dart only` for field models). Follow [Studio First Steps](STUDIO_FIRST_STEPS.md) and `HOW-TO-USE.txt` for `v0.3.3-beta`.
-
-## What was and was not checked (Studio `v0.3.2-beta`)
-
-Checked: automated Studio and Engine test suites, and on one Windows machine the import-to-rollback workflow for all nine battle characters in controlled battle setups. Live preview editing was checked on imported Lavitz and Shana.
-
-Not checked:
-- Natural story gameplay with replacement models.
-- Visual quality of replacement models and corrections has not been formally accepted.
-- Regression rendering of the prison scene with Albert and HD Fruegel, and Dart field runtime behavior.
-- One Windows file-symlink protection case could not be exercised on the test machine.
-- Binaries are not code-signed and were tested on one machine.
-- Academy v26.1 was written before `v0.3.2-beta`: it calls the app HD Pose Studio, describes custom import as Dart only, and describes pasting the Live Game session file by hand.
+- **Scope & exclusions:** Custom **battle and outside-battle (field)** character import works for all nine playable characters (outside-battle weapons and wings stay the game's own; prisoner Albert, the King, and cloaked Lloyd are not covered). Custom **battle weapons and animated bows** are supported. **Replacing NPC models** and **batch auto-fix across many clips at once** are not in this release.
+- **Recalibrating earlier imports:** Characters imported in earlier Studio versions retain their old calibration until you recalibrate or import them again. Hand-made weight repairs are not applied automatically to a new import of the same model.
+- **Safe-fix Apply not exercised on screen:** In animation diagnostics, **Preview safe fixes…** ran in the rebuilt app image, but the tested sample produced no accepted repair to apply (automated unit and asset tests cover the apply/undo paths; `EngineReplayAudit` passed `28,704` samples with `0` failures).
+- **Deferred diagnostics follow-ups (planned for the next release):** Over-rejection of safe fixes on built-in battle rigs carrying a weapon has not been separately audited, and extra fixtures for edge-case safe-fix paths (key removal, key-keeping fallback, and sibling-drift rejection) are deferred to the next release.
+- **Live preview of a battle correction not exercised:** Packaged `v0.4.0-beta` Live Game verification exercised an outside-battle field scene through disconnect and clean exit (`Live Game.cmd` exit `0`); live preview of a battle correction was not exercised in the packaged `v0.4.0-beta` smoke.
+- **Host-limited symlink tests:** 3 Windows `FilesystemPrivilege` symlink tests were skipped on the qualification host (the host lacks Windows file-symlink privilege; NTFS junction tests passed `6/6`, and all other mandatory Studio tiers passed with `0` skips: Unit `56`, Asset `428`, PackagedGui `12`, Interactive `7`).
+- **Interactive Academy v27 limits:** Updated for `v0.4.0-beta` with nine new screenshots, but **four pictures are still from `v0.3`** (`blending.png`, `package-confirmed.png`, `live-session-box.png`, and `live-connected.png`), and Node-based Academy browser checks were not run on the qualification host.
+- **Companion HD mode:** Paired with **[LOD HD Player `v0.1.6-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.6-beta)** (`%LOCALAPPDATA%\LOD HD Player\runtime`); `v0.1.5-beta` and earlier Player versions are refused.
+- **Studio does not self-update:** There is no `Update.cmd` for Studio; download new releases from the Releases page.
+- **Setup & authoring notes:** Extract the Studio Starter Assets before first launch. Install Studio into a plain ASCII path. Shana and Miranda require `LeftForeArm`, `LeftHand`, and `RightHand` (finger joints optional, open hand by default) and support body-joint corrections only. Native previews approximate PS1 rendering. Original-game-derived battle timelines are not hosted; generate them locally ([policy](https://github.com/daemon2007/LOD-HD-Assets/blob/main/BATTLE_CLIP_LIBRARY_POLICY.md)). Binaries are not code-signed.
 
 ## Known Studio UI issues
 
 - The import wizard can pause briefly while preparing animations.
 - Walk corrections appear only while walking (running is default; hold **Shift** on keyboard to walk).
+- A correction placed between frames (fractional keyframe) is refused by safe fixes with `"Spike is not caused by an active authored keyframe"`; the Head is not in the verified joint set for safe fixes.
 - Once, at 200% display scaling, the Pose inspector showed the previous joint's values; switching tabs refreshes it.
 - Do not reopen a project that holds a view-only draft in an earlier `v0.3` build.

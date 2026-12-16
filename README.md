@@ -26,7 +26,7 @@
 
 <br /><br />
 
-<sub><b>Official Project Handbook</b> &nbsp;·&nbsp; Player <b>v0.1.5-beta</b> &nbsp;·&nbsp; Studio <b>v0.3.3-beta</b> &nbsp;·&nbsp; Built on <a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains">Severed Chains 3.0.0</a></sub><br />
+<sub><b>Official Project Handbook</b> &nbsp;·&nbsp; Player <b>v0.1.6-beta</b> &nbsp;·&nbsp; LOD Character Studio <b>v0.4.0-beta</b> &nbsp;·&nbsp; Built on <a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains">Severed Chains 3.0.0</a></sub><br />
 <sub>Unofficial, noncommercial community project. No original PS1 game assets are included.</sub>
 
 </div>
@@ -40,7 +40,7 @@
     <td width="50%" valign="top">
       <h3>For Players</h3>
       <ul>
-        <li><a href="PLAYER_INSTALL.md"><b>Install &amp; Play Guide</b></a> — step-by-step setup for Windows x64</li>
+        <li><a href="PLAYER_INSTALL.md"><b>Install &amp; Play Guide</b></a> — step-by-step setup &amp; updating for Windows x64</li>
         <li><a href="PLAYER_CORRECTION_ACTIVATION_GUIDE.md"><b>Install Community Animation Fixes</b></a> — activate <code>.animcorr.json</code> files</li>
         <li><a href="KNOWN_LIMITATIONS.md"><b>Known Limitations &amp; Beta QA</b></a> — current scope and caveats</li>
       </ul>
@@ -48,7 +48,8 @@
     <td width="50%" valign="top">
       <h3>For Modders &amp; Animators</h3>
       <ul>
-        <li><a href="STUDIO_FIRST_STEPS.md"><b>Studio First Steps</b></a> — launch LOD Studio &amp; Starter Assets</li>
+        <li><a href="STUDIO_FIRST_STEPS.md"><b>Studio First Steps</b></a> — launch LOD Character Studio (formerly HD Pose Studio) &amp; Starter Assets</li>
+        <li><a href="LIVE_GAME.md"><b>Live Game Guide</b></a> — connect Studio to the Companion runtime</li>
         <li><a href="ACADEMY_PRACTICE.md"><b>Interactive Academy Practice</b></a> — guided offline lessons</li>
         <li><a href="CONTRIBUTING.md"><b>Contributing Guide</b></a> — share fixes, report bugs &amp; develop</li>
       </ul>
@@ -62,10 +63,10 @@
 
 | Who You Are | Download | Repository |
 | --- | --- | --- |
-| **Player (just want to play HD)** | `LOD-HD-Player-v0.1.5-beta-win64.zip` (538 MiB) | [LOD-HD-Player Releases](https://github.com/daemon2007/LOD-HD-Player/releases/latest) |
-| **New Animator / Modder** | `LOD-Character-Studio-v0.3.3-beta-win64.zip` + Kongol Starter Assets | [LOD-Studio](https://github.com/daemon2007/LOD-Studio/releases/latest) &amp; [LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets/releases) |
+| **Player (just want to play HD)** | `LOD-HD-Player-v0.1.6-beta-win64.zip` (757.5 MiB) — or run `Update.cmd` from `v0.1.5-beta` | [LOD-HD-Player Releases](https://github.com/daemon2007/LOD-HD-Player/releases/latest) |
+| **New Animator / Modder** | `LOD-Character-Studio-v0.4.0-beta-win64.zip` (63.4 MiB) + Kongol Starter Assets | [LOD-Studio](https://github.com/daemon2007/LOD-Studio/releases/latest) &amp; [LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets/releases) |
 | **Full 9-Character Animator** | Add Authoring Assets Part 1 &amp; 2 + local Option A battle timelines | [LOD-HD-Assets Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) |
-| **Live In-Game Previewer** | `LOD-Character-Studio-v0.3.3-beta-companion-win64.zip` | [LOD-Studio Releases](https://github.com/daemon2007/LOD-Studio/releases/latest) |
+| **Live In-Game Previewer** | `LOD-Character-Studio-v0.4.0-beta-companion-win64.zip` (109.7 MiB, pairs with Player `v0.1.6-beta`) | [LOD-Studio Releases](https://github.com/daemon2007/LOD-Studio/releases/latest) |
 
 ---
 
@@ -73,8 +74,8 @@
 
 | Repository | Purpose | Latest |
 | --- | --- | --- |
-| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.5-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta) |
-| **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** | Character importer, live animation editor &amp; Interactive Academy v26.1 | [`v0.3.3-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta) |
+| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.6-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.6-beta) |
+| **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** | LOD Character Studio (formerly HD Pose Studio): 9-character &amp; weapon importer, animation diagnostics &amp; Interactive Academy v27 | [`v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta) |
 | **[LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets)** | Starter packs, 9-character authoring rigs, weapons &amp; clip policy | [Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) |
 | **[LOD-HD-Documentation](https://github.com/daemon2007/LOD-HD-Documentation)** | Install guides, Academy onboarding, known limitations &amp; contributing | [Handbook](https://github.com/daemon2007/LOD-HD-Documentation) |
 

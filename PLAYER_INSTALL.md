@@ -1,6 +1,6 @@
-# Install and Play on Windows (`LOD HD Player v0.1.5-beta`)
+# Install and Play on Windows (`LOD HD Player v0.1.6-beta`)
 
-> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.1.5-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)** and download [**`LOD-HD-Player-v0.1.5-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.5-beta/LOD-HD-Player-v0.1.5-beta-win64.zip) (`538.0 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play.
+> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.1.6-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.6-beta)** and download [**`LOD-HD-Player-v0.1.6-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.6-beta/LOD-HD-Player-v0.1.6-beta-win64.zip) (`757.5 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play. *(Already on `v0.1.5-beta`? Just run `Update.cmd` in your existing install.)*
 
 ---
 
@@ -10,13 +10,13 @@
 2. **Official [Severed Chains 3.0.0 (Windows x64)](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/tag/release-3.0.0)** — unzip it into its own folder (keep its `gfx/intro.mp4` and `patches/replacements/chester.tim` files intact).
 3. **[Java 25 (Windows x64)](https://docs.aws.amazon.com/corretto/latest/corretto-25-ug/downloads-list.html)** — if you already ran official Severed Chains, Setup can automatically detect and reuse its Java 25.
 4. **Your own 4 NTSC-U PS1 discs** (`.bin` disc images) — *or* an already extracted Severed Chains `files` folder. ([Upstream media guidance](https://legendofdragoon.org/projects/severed-chains/))
-5. **Free disk space:** About `7.5 GiB` free for a fresh 4-disc extraction (or `~2 GiB` if reusing an existing `files` folder).
+5. **Free disk space:** About `7.5 GiB` free for a fresh 4-disc extraction (or `~2.5 GiB` if reusing an existing `files` folder).
 
 ---
 
 ## 2. Install (4 Steps)
 
-1. **Unzip** `LOD-HD-Player-v0.1.5-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
+1. **Unzip** `LOD-HD-Player-v0.1.6-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
 2. **Double-click `Setup.cmd`** and answer the prompts to select:
    - Your official Severed Chains 3.0.0 folder
    - Java 25 (if not detected automatically)
@@ -30,16 +30,13 @@
 
 ---
 
-## 3. Upgrading from `v0.1.3-beta` or `v0.1.2-beta`
+## 3. Upgrading from an Earlier Beta
 
-`v0.1.5-beta` installs cleanly into `%LOCALAPPDATA%\LOD HD Player`, side by side with older versions (your old install and saves are never modified).
-
-1. Run **`Setup.cmd`** from the `v0.1.5-beta` ZIP.
-2. If Setup finds saves from `v0.1.3-beta` or `v0.1.2-beta`, it automatically offers to copy them — answer **`Y`** to copy.
-3. If Setup asks for game data, you can point it to your existing extracted `files` folder.
-4. **Optional (animation corrections):** Copy files from your old `state\corrections` folder into `%LOCALAPPDATA%\LOD HD Player\state\corrections`. *(Note: corrections made for the older Dart model do not apply to the new V3 Dart in `v0.1.5-beta`.)*
-
-> **Note on `Update.cmd` in `v0.1.5-beta`:** Because this repository moved to `daemon2007/LOD-HD-Player`, `Update.cmd` inside `v0.1.5-beta` points to the pre-move URL. To upgrade to a future release, download the new ZIP and run its `Setup.cmd`.
+- **From `v0.1.5-beta`:** Double-click **`Update.cmd`** inside your existing `%LOCALAPPDATA%\LOD HD Player` folder. It downloads `v0.1.6-beta`, verifies its SHA-256 checksum, and upgrades in place while preserving your saves, settings, and user files.
+- **From `v0.1.4-beta` or earlier:** Earlier versions cannot update themselves (`v0.1.4-beta` targeted the pre-move repository URL). Download [`LOD-HD-Player-v0.1.6-beta-win64.zip`](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.6-beta/LOD-HD-Player-v0.1.6-beta-win64.zip), extract it into a new folder, and run **`Setup.cmd`**:
+  - From `v0.1.4-beta`, `Setup.cmd` upgrades `%LOCALAPPDATA%\LOD HD Player` in place while keeping your saves and settings.
+  - From `v0.1.3-beta` or `v0.1.2-beta`, `Setup.cmd` installs side by side into `%LOCALAPPDATA%\LOD HD Player`, leaves your older install untouched, and offers to copy your saves (`Y`).
+- **Saved pose corrections:** Pose corrections saved against earlier built-in models no longer load in `v0.1.6-beta` because all nine characters' battle and unarmed field models were recalibrated. Re-create them on the updated models if needed. Your game saves are unaffected.
 
 ---
 
@@ -49,6 +46,7 @@
 | --- | --- |
 | Play with HD models enabled | `Play HD.cmd` |
 | Play with original PS1 models | `Play Native.cmd` |
+| Update in place to newer releases | `Update.cmd` |
 | Check / repair installed files | `Repair or Verify.cmd` |
 | Uninstall (keeps your saves & settings) | `Uninstall.cmd` |
 
@@ -67,9 +65,9 @@ To reuse existing extracted game data, pass `-RetailFiles 'D:\Existing Local Dat
 
 ### Verify ZIP checksum
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.1.5-beta-win64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.1.6-beta-win64.zip'
 ```
-Compare against `LOD-HD-Player-v0.1.5-beta-SHA256SUMS.txt` (`a4a61835ca31fce75ff84e8cf19433b162e52ea8cf5fdf0aa29b86a1d6c8404a`).
+Compare against `LOD-HD-Player-v0.1.6-beta-SHA256SUMS.txt` (`4717d10e50852bcc77e75c0659d0b27683e975d35d6741f47158bb649970ca6d`).
 
 ### Manual save import
 ```powershell
@@ -88,4 +86,4 @@ Compare against `LOD-HD-Player-v0.1.5-beta-SHA256SUMS.txt` (`a4a61835ca31fce75ff
 
 ---
 
-[Install Community Animation Fixes](PLAYER_CORRECTION_ACTIVATION_GUIDE.md) · [Known Limitations](KNOWN_LIMITATIONS.md) · [LOD Character Studio (`v0.3.3-beta`)](STUDIO_FIRST_STEPS.md)
+[Install Community Animation Fixes](PLAYER_CORRECTION_ACTIVATION_GUIDE.md) · [Known Limitations](KNOWN_LIMITATIONS.md) · [LOD Character Studio (`v0.4.0-beta`)](STUDIO_FIRST_STEPS.md)
