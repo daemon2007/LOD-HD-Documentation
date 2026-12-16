@@ -8,21 +8,13 @@
 
 <br /><br />
 
-<a href="PLAYER_INSTALL.md">
-  <img src="assets/btn-install-guide.svg" alt="Install and Play Guide" height="40" />
-</a>
+<a href="PLAYER_INSTALL.md"><img src="assets/btn-install-guide.svg" alt="Install and Play Guide" height="40" /></a>
 &nbsp;
-<a href="STUDIO_FIRST_STEPS.md">
-  <img src="assets/btn-studio-guide.svg" alt="Studio First Steps" height="40" />
-</a>
+<a href="STUDIO_FIRST_STEPS.md"><img src="assets/btn-studio-guide.svg" alt="Studio First Steps" height="40" /></a>
 &nbsp;
-<a href="https://daemon2007.github.io/LOD-HD-Player/">
-  <img src="assets/btn-live-showcase.svg" alt="Interactive Showcase" height="40" />
-</a>
+<a href="https://daemon2007.github.io/LOD-HD-Player/"><img src="assets/btn-live-showcase.svg" alt="Interactive Showcase" height="40" /></a>
 &nbsp;
-<a href="https://github.com/daemon2007/LOD-HD-Player/releases/latest">
-  <img src="assets/btn-download-player.svg" alt="Download Player" height="40" />
-</a>
+<a href="https://github.com/daemon2007/LOD-HD-Player/releases/latest"><img src="assets/btn-download-player.svg" alt="Download Player" height="40" /></a>
 
 <br /><br />
 
