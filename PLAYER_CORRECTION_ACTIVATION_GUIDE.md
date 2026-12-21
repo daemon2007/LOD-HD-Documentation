@@ -14,4 +14,4 @@ One correction can affect every Addition that shares its native animation. Studi
 
 - Close the game and rename `state/corrections` to `state/corrections.disabled`. Start **Play HD** to use production animation. Rename the folder back after closing the game to enable your corrections again.
 - To disable one file, move it outside `state/corrections` and restart.
-- **Play Native** ignores user corrections. Repair and uninstall leave the user correction files under `state`. The accepted installer uses side-by-side installations for a different release. Copy the corrections you want to the new install's state and check compatibility after launching.
+- **Play Native** ignores user corrections. Repair, uninstall, and in-place upgrades via `Update.cmd` preserve your files under `state/corrections`. When a release recalibrates built-in models, existing corrections saved against older models no longer load and must be re-created.

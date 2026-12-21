@@ -1,11 +1,15 @@
-# Academy v25 practice setup
+# Interactive Academy v27 Practice Setup
 
-> This page and its manifest describe the Academy v25 exercises of Studio `v0.2-beta`. **LOD Character Studio `v0.4.0-beta`** (formerly HD Pose Studio) bundles **Interactive Academy v27**, which carries its own updated setup guidance for all nine characters, custom battle weapons/bows, single-clip diagnostics, and Player `v0.1.6-beta` *(four screenshots in Academy v27 remain from `v0.3`: `blending.png`, `package-confirmed.png`, `live-session-box.png`, and `live-connected.png`)*.
+**LOD Character Studio `v0.4.0-beta`** (formerly HD Pose Studio) bundles **Interactive Academy v27**, with updated offline lessons covering all nine playable characters, custom battle weapons/bows, single-clip animation diagnostics, and Companion HD play with Player `v0.1.6-beta` or `v0.1.7-beta`.
 
-Open **Help Me** in Studio or use **F1** in the relevant editing panel. The embedded Academy opens in your browser and works offline. For browser-only study, extract `LOD-Character-Studio-v0.4.0-beta-academy-v27-learner.zip` separately and open `index.html`. The learner archive matches the version included in Studio.
+*(Four screenshots in Academy v27 remain from `v0.3`: `blending.png`, `package-confirmed.png`, `live-session-box.png`, and `live-connected.png`.)*
 
-Start with the [Studio setup](STUDIO_FIRST_STEPS.md). Work in a new project under the app's `state` folder. Keep a clean copy of the prepared library and make checkpoints before editing. The [dependency manifest](ACADEMY_EXERCISE_DEPENDENCY_MANIFEST.csv) gives the files and setup for each desktop exercise (written for Academy v25). Where it lists a substitute, follow the exercise's process with the named substitute. Expect different poses and timing from the screenshots.
+Open **Help Me** in Studio or press **F1** in the relevant editing panel to open the embedded Academy in your browser (works offline). For browser-only study, extract `LOD-Character-Studio-v0.4.0-beta-academy-v27-learner.zip` from [LOD-Studio `v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta) and open `index.html`.
 
-For Albert, Haschel, and advanced Kongol exercises, extract all named authoring archives at the Studio executable directory. Retain the nested `library` folder. Read the manifest before trying to reproduce a specific clip, crop, correction, or project from a lesson.
+Start with [Studio First Steps](STUDIO_FIRST_STEPS.md). Work in a new project under the app's `state` folder, keep a clean copy of the prepared library, and make checkpoints before editing. For Albert, Haschel, and advanced Kongol exercises, extract all named authoring archives into the Studio executable directory and retain the nested `library` folder.
 
-Live Battle, Live Studio and Scene Explorer exercises need a compatible companion runtime (`v0.4.0-beta`) and user-local game data. Create your own test projects and a fresh local session for Live Game. The legacy project snapshots, historic sessions and development captures remain reference examples. Use the offline exercises if you have only the portable app. [Live Game setup and status](LIVE_GAME.md)
+Live Battle, Live Studio, and Scene Explorer exercises need the `v0.4.0-beta` Companion runtime and user-local game data. See [Live Game](LIVE_GAME.md).
+
+## Historical: Academy v25 Exercise Manifest
+
+The archived [`ACADEMY_EXERCISE_DEPENDENCY_MANIFEST.csv`](ACADEMY_EXERCISE_DEPENDENCY_MANIFEST.csv) is preserved as a **historical** reference for **Academy v25** (Studio `v0.2-beta`). Its lesson setup notes and substitutes predate Interactive Academy v27.

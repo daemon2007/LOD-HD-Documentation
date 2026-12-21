@@ -1,3 +1,21 @@
+# LOD HD Player v0.1.7-beta (Latest Player Release)
+
+Published December 21, 2026 on **[LOD-HD-Player `v0.1.7-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.7-beta)** (public `main` `4d31e7567f6166f1fbaf90b4ab9c6999309bf5b3`). It supersedes `v0.1.6-beta`.
+
+- **HD character & rigid-prop lighting (ON by default in `Play HD`, PRs #9, #17):** `hd.lighting` defaults to `lit` (colour scale `1.0`) and `hd.lighting.propPartRotation` defaults to `true`. Opt out with `-Dhd.lighting=unlit`, tune with `-Dhd.lighting.scale=<float>` in `(0, 2]`, or restore character-root lighting for rigid props with `-Dhd.lighting.propPartRotation=false`.
+- **Fruegel outside-battle (field) HD model (ON by default, PRs #20, #22):** `fruegel.field=true` in the packaged release catalog (`14` assets under `assets/p220/`).
+- **Locale-neutral XA Opus extraction / verification fix (ON by default, PR #21 / Issue #11):** Prevents locale-dependent Opus metadata mismatches on non-English Windows locales (verified on `ar-EG` and `en-US`).
+- **Optional offline 4K field backgrounds (`HD Backgrounds.cmd`, PRs #19, #23–#29; OFF by default):** Opt-in external scenery configurator beside `Play HD.cmd` with ten-fingerprint SHA-256 verification (`runtime/scenery-seed.json`), Experimental consent notice, and preserved preferences across upgrades. Works whether launched by double-click or from PowerShell 7 (`Get-FileHash` replaced with `.NET SHA256`). Ignored completely by `Play Native.cmd`.
+  - Artwork provided separately by **`qmqz`** (both links carry the same file):
+    - **Official download:** https://drive.google.com/drive/folders/1CxU0UhbBCANn4AnsIKWYmYQwGX2cTgZl
+    - **Alternate download (approved by qmqz):** https://drive.google.com/file/d/116NG_674djfnOzG64J9LFJxvcxrS74uX/view
+- **NPC replacement infrastructure (PRs #10, #12–#14):** Prepared infrastructure only — not active in packaged `v0.1.7-beta` releases (`user_npc_props=0`, `overrides=[]`).
+- **Updating:** From `v0.1.5-beta` or `v0.1.6-beta`, run `Update.cmd` in your existing install (verified live against GitHub). From `v0.1.4-beta` or earlier, download `v0.1.7-beta` and run `Setup.cmd`.
+- **Qualification summary:** `releaseInfrastructureTest` `57/57`, `packagingChecksTest` `13/13`, `apiCompatibilityCheck` OK, `Test-PlayerUpdater.ps1` `20/20`, `Test-SceneryCatalog.ps1` `25/25`, `4/4` carried OSV advisories (`0` new vs `v0.1.6-beta`), and live `Update.cmd` upgrade from `v0.1.6-beta` passed with saves and scenery state byte-identical.
+- **Known limits:** External 4K backgrounds have visible seams in some areas and higher VRAM usage; cut 57 was not separately seen (same module as cut 725); hosted background catalog updates & revocation are deferred to `v0.1.8-beta`; `v0.1.6-beta` model limits carry over. See [Known Limitations](KNOWN_LIMITATIONS.md).
+
+---
+
 # LOD Character Studio v0.4.0-beta (Latest Studio Release)
 
 Published December 16, 2026 on **[LOD-Studio `v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta)**. It supersedes `v0.3.3-beta`.
@@ -12,7 +30,7 @@ Published December 16, 2026 on **[LOD-Studio `v0.4.0-beta`](https://github.com/d
 
 ---
 
-# LOD HD Player v0.1.6-beta (Latest Player Release)
+# LOD HD Player v0.1.6-beta (superseded)
 
 Published December 16, 2026 on **[LOD-HD-Player `v0.1.6-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.6-beta)**. It supersedes `v0.1.5-beta`.
 
@@ -37,21 +55,21 @@ Published December 14, 2026 on **[LOD-Studio `v0.3.3-beta`](https://github.com/d
 
 # LOD HD Player v0.1.5-beta (superseded)
 
-Published December 14, 2026 on **[LOD-HD-Player 0.1.5-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)**. It supersedes 0.1.4-beta.
+Published December 14, 2026 on **[LOD-HD-Player v0.1.5-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)**. It supersedes v0.1.4-beta.
 
 - **Fixed Update.cmd for daemon2007/LOD-HD-Player:** Updates the pinned updater URLs and latest.json so in-place Full-ZIP updates work after the repository move.
-- **Includes everything from 0.1.4-beta:** Built-in V3 Dart (battle + field + opening chase), all 9 playable HD characters, Urobolus, cloaked Lloyd, Feyrbrand, Hoax Kongol, Emperor Doel, managed side-by-side install (%LOCALAPPDATA%\LOD HD Player), and Play Native.cmd fallback.
-- **Upgrading from 0.1.4-beta:** Download LOD-HD-Player-v0.1.5-beta-win64.zip and run Setup.cmd once to upgrade in place; future releases can use Update.cmd.
+- **Includes everything from v0.1.4-beta:** Built-in V3 Dart (battle + field + opening chase), all 9 playable HD characters, Urobolus, cloaked Lloyd, Feyrbrand, Hoax Kongol, Emperor Doel, managed side-by-side install (%LOCALAPPDATA%\LOD HD Player), and Play Native.cmd fallback.
+- **Upgrading from v0.1.4-beta:** Download LOD-HD-Player-v0.1.5-beta-win64.zip and run Setup.cmd once to upgrade in place; future releases can use Update.cmd.
 
 ---
 
 # LOD HD Player v0.1.4-beta (superseded)
 
-Published December 14, 2026 on **[LOD-HD-Player 0.1.4-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.4-beta)**. It replaces 0.1.3-beta for playing.
+Published December 14, 2026 on **[LOD-HD-Player v0.1.4-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.4-beta)**. It replaces v0.1.3-beta for playing.
 
 - **New built-in Dart model (V3):** Replaces Dart in battle and field scenes, including the Feyrbrand chase in the opening. Play Native.cmd still shows original PS1 models.
-- **Side-by-side install & save copy:** Installs by default to %LOCALAPPDATA%\LOD HD Player and automatically offers to copy saves from 0.1.3-beta or 0.1.2-beta (Y).
-- **Note on Update.cmd:** Because this repository moved to daemon2007/LOD-HD-Player, Update.cmd inside 0.1.4-beta points to the pre-move URL; upgrade to future versions by downloading the new ZIP and running Setup.cmd.
+- **Side-by-side install & save copy:** Installs by default to %LOCALAPPDATA%\LOD HD Player and automatically offers to copy saves from v0.1.3-beta or v0.1.2-beta (Y).
+- **Note on Update.cmd:** Because this repository moved to daemon2007/LOD-HD-Player, Update.cmd inside v0.1.4-beta points to the pre-move URL; upgrade to future versions by downloading the new ZIP and running Setup.cmd.
 - See [Install and Play](PLAYER_INSTALL.md) and [Known Limitations](KNOWN_LIMITATIONS.md).
 
 ---
@@ -67,7 +85,7 @@ Published December 13, 2026 on **[LOD-HD-Player v0.1.3-beta](https://github.com/
 
 ---
 
-# LOD Character Studio v0.3.2-beta
+# LOD Character Studio v0.3.2-beta (superseded)
 
 Published December 9, 2026 on **[LOD-Studio v0.3.2-beta](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.2-beta)**. It replaces v0.3.1-beta. HD Pose Studio is now **LOD Character Studio**.
 
@@ -100,7 +118,7 @@ Published on **[LOD-Studio v0.3-beta](https://github.com/daemon2007/LOD-Studio/r
 
 ---
 
-# HD Pose Studio v0.2-beta (Studio & Native Actor Explorer Update)
+# HD Pose Studio v0.2-beta (Studio & Native Actor Explorer Update, superseded)
 
 Published on **[LOD-Studio v0.2-beta](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.2-beta)** (owner-accepted for public community beta). **No previous Studio version is required.**
 
@@ -118,7 +136,7 @@ Published on **[LOD-Studio v0.2-beta](https://github.com/daemon2007/LOD-Studio/r
 
 ---
 
-# LOD HD Player v0.1.2-beta (Player Update)
+# LOD HD Player v0.1.2-beta (superseded)
 
 Supersedes `v0.1.0-beta` for the **Windows Player** runtime (`LOD-HD-Player-v0.1.2-beta-win64.zip`, [LOD-HD-Player v0.1.2-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.2-beta)).
 
@@ -128,7 +146,7 @@ Supersedes `v0.1.0-beta` for the **Windows Player** runtime (`LOD-HD-Player-v0.1
 
 ---
 
-# First Community Beta (M3-4B.2, `v0.1.0-beta`)
+# First Community Beta (M3-4B.2, `v0.1.0-beta`, superseded)
 
 Built from Engine `851583f4e2d08d0a77cba0e3882a326c2cca10f9` and HD Pose Studio `9d9d64af403623937cd6252d8c3b4f7b3d10ebc5`.
 

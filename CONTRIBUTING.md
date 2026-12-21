@@ -19,5 +19,5 @@ You don't need to write code to improve the remaster:
 
 ## 3. Continue Engine, Studio, or Asset Development
 - **Engine (`LOD-HD-Player`):** Build from source with Windows x64 Java 25 and Gradle 9.1.0 (`BUILD_AND_PACKAGE.md`). Keep original PS1 assets outside the repository and preserve native-mode fallback.
-- **Editor (`LOD-Studio`):** Build from source (`BUILD.md`) and run `poseStudioTest` before opening a PR.
+- **Editor (`LOD-Studio`):** Build from source (`BUILD.md`) and run `studioUnitTest` before opening a PR.
 - **Assets (`LOD-HD-Assets`):** Start from the approved production rigs/weapons, keep master assets intact, and document provenance and SHA-256 hashes for any new derivative.
