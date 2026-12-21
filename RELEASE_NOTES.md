@@ -10,7 +10,7 @@ Published December 21, 2026 on **[LOD-HD-Player `v0.1.7-beta`](https://github.co
     - **Official download:** https://drive.google.com/drive/folders/1CxU0UhbBCANn4AnsIKWYmYQwGX2cTgZl
     - **Alternate download (approved by qmqz):** https://drive.google.com/file/d/116NG_674djfnOzG64J9LFJxvcxrS74uX/view
 - **NPC replacement infrastructure (PRs #10, #12–#14):** Prepared infrastructure only — not active in packaged `v0.1.7-beta` releases (`user_npc_props=0`, `overrides=[]`).
-- **Updating:** From `v0.1.5-beta` or `v0.1.6-beta`, run `Update.cmd` in your existing install (verified live against GitHub). From `v0.1.4-beta` or earlier, download `v0.1.7-beta` and run `Setup.cmd`.
+- **Updating:** From `v0.1.5-beta` or `v0.1.6-beta`, run `Update.cmd` in your existing install (both `v0.1.5-beta → v0.1.7-beta` and `v0.1.6-beta → v0.1.7-beta` upgrades are verified live against GitHub). From `v0.1.4-beta` or earlier, download `v0.1.7-beta` and run `Setup.cmd`.
 - **Qualification summary:** `releaseInfrastructureTest` `57/57`, `packagingChecksTest` `13/13`, `apiCompatibilityCheck` OK, `Test-PlayerUpdater.ps1` `20/20`, `Test-SceneryCatalog.ps1` `25/25`, `4/4` carried OSV advisories (`0` new vs `v0.1.6-beta`), and live `Update.cmd` upgrade from `v0.1.6-beta` passed with saves and scenery state byte-identical.
 - **Known limits:** External 4K backgrounds have visible seams in some areas and higher VRAM usage; cut 57 was not separately seen (same module as cut 725); hosted background catalog updates & revocation are deferred to `v0.1.8-beta`; `v0.1.6-beta` model limits carry over. See [Known Limitations](KNOWN_LIMITATIONS.md).
 
