@@ -1,4 +1,16 @@
-# LOD HD Player v0.1.7-beta (Latest Player Release)
+# LOD HD Player v0.1.8-beta (Latest Player Release)
+
+Published December 21, 2026 on **[LOD-HD-Player `v0.1.8-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.8-beta)** (engine commit `bd3e12f2a5fcd5a3d3b0a82af29bc2ede594d013`). It supersedes `v0.1.7-beta`.
+
+- **Setup no longer refuses good audio files ([Issue #11](https://github.com/daemon2007/LOD-HD-Player/issues/11), PR #31):** Severed Chains converts the game's 41 music and voice files on your PC, and the result can differ slightly between PCs. Setup used to stop with `Canonical Ogg digest mismatch`. Setup, `Repair or Verify.cmd` and both Play commands now accept these files if they are complete, undamaged and the right length, and HD stays on. Missing or damaged audio still stops, and all other game files must still match exactly.
+- **Nothing else changed:** Models, animations, HD backgrounds and bundled libraries are the same as in `v0.1.7-beta`.
+- **Updating:** From `v0.1.5-beta` or later, run `Update.cmd` in your existing install. From `v0.1.4-beta` or earlier, or if Setup never finished, download `v0.1.8-beta` and run `Setup.cmd`.
+- **Qualification summary:** `releaseInfrastructureTest` `63/63`, `packagingChecksTest` `13/13`, `apiCompatibilityCheck` OK, `Test-PlayerUpdater.ps1` `20/20`, `Test-SceneryCatalog.ps1` passed. Setup, Play HD and Play Native passed with all 41 audio files re-converted. The `v0.1.7-beta → v0.1.8-beta` update was tested before release with a local copy, with saves and background choices unchanged.
+- **Known limits:** Not tested on an AMD PC. LOD Character Studio `v0.4.0-beta`'s Companion still has the older audio check. `v0.1.7-beta` limits carry over. See [Known Limitations](KNOWN_LIMITATIONS.md).
+
+---
+
+# LOD HD Player v0.1.7-beta (superseded)
 
 Published December 21, 2026 on **[LOD-HD-Player `v0.1.7-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.7-beta)** (public `main` `4d31e7567f6166f1fbaf90b4ab9c6999309bf5b3`). It supersedes `v0.1.6-beta`.
 
@@ -12,7 +24,7 @@ Published December 21, 2026 on **[LOD-HD-Player `v0.1.7-beta`](https://github.co
 - **NPC replacement infrastructure (PRs #10, #12–#14):** Prepared infrastructure only — not active in packaged `v0.1.7-beta` releases (`user_npc_props=0`, `overrides=[]`).
 - **Updating:** From `v0.1.5-beta` or `v0.1.6-beta`, run `Update.cmd` in your existing install (both `v0.1.5-beta → v0.1.7-beta` and `v0.1.6-beta → v0.1.7-beta` upgrades are verified live against GitHub). From `v0.1.4-beta` or earlier, download `v0.1.7-beta` and run `Setup.cmd`.
 - **Qualification summary:** `releaseInfrastructureTest` `57/57`, `packagingChecksTest` `13/13`, `apiCompatibilityCheck` OK, `Test-PlayerUpdater.ps1` `20/20`, `Test-SceneryCatalog.ps1` `25/25`, `4/4` carried OSV advisories (`0` new vs `v0.1.6-beta`), and live `Update.cmd` upgrade from `v0.1.6-beta` passed with saves and scenery state byte-identical.
-- **Known limits:** External 4K backgrounds have visible seams in some areas and higher VRAM usage; cut 57 was not separately seen (same module as cut 725); hosted background catalog updates & revocation are deferred to `v0.1.8-beta`; `v0.1.6-beta` model limits carry over. See [Known Limitations](KNOWN_LIMITATIONS.md).
+- **Known limits:** External 4K backgrounds have visible seams in some areas and higher VRAM usage; cut 57 was not separately seen (same module as cut 725); hosted background catalog updates & revocation are deferred to a later release; `v0.1.6-beta` model limits carry over. See [Known Limitations](KNOWN_LIMITATIONS.md).
 
 ---
 
