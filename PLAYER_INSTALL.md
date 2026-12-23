@@ -1,6 +1,6 @@
-# Install and Play on Windows (`LOD HD Player v0.1.8-beta`)
+# Install and Play on Windows (`LOD HD Player v0.1.9-beta`)
 
-> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.1.8-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.8-beta)** and download [**`LOD-HD-Player-v0.1.8-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.8-beta/LOD-HD-Player-v0.1.8-beta-win64.zip) (`792.3 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play. *(Already on `v0.1.5-beta` or later? Just run `Update.cmd` in your existing install.)*
+> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.1.9-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.9-beta)** and download [**`LOD-HD-Player-v0.1.9-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.9-beta/LOD-HD-Player-v0.1.9-beta-win64.zip) (`806.3 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play. *(Already on `v0.1.5-beta` or later? Just run `Update.cmd` in your existing install.)*
 
 ---
 
@@ -16,7 +16,7 @@
 
 ## 2. Install (5 Steps)
 
-1. **Unzip** `LOD-HD-Player-v0.1.8-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
+1. **Unzip** `LOD-HD-Player-v0.1.9-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
 2. **Double-click `Setup.cmd`** and answer the prompts to select:
    - Your official Severed Chains 3.0.0 folder
    - Java 25 (if not detected automatically)
@@ -33,8 +33,9 @@
 
 ## 3. Upgrading from an Earlier Beta
 
-- **From `v0.1.5-beta` or later:** Double-click **`Update.cmd`** inside your existing `%LOCALAPPDATA%\LOD HD Player` folder. It downloads `v0.1.8-beta`, verifies its SHA-256 checksum, and upgrades in place while preserving your saves, `scenery.json`, `scenery-trust/`, settings, and user files.
-- **From `v0.1.4-beta` or earlier:** Download [`LOD-HD-Player-v0.1.8-beta-win64.zip`](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.8-beta/LOD-HD-Player-v0.1.8-beta-win64.zip), extract it into a new folder, and run **`Setup.cmd`** (upgrades in place or installs side by side and offers to copy your saves).
+- **From `v0.1.5-beta` or later:** Double-click **`Update.cmd`** inside your existing `%LOCALAPPDATA%\LOD HD Player` folder. It downloads `v0.1.9-beta`, verifies its SHA-256 checksum, and upgrades in place while preserving your saves, `scenery.json`, `scenery-trust/`, settings, and user files.
+- **From `v0.1.4-beta` or earlier:** Download [`LOD-HD-Player-v0.1.9-beta-win64.zip`](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.9-beta/LOD-HD-Player-v0.1.9-beta-win64.zip), extract it into a new folder, and run **`Setup.cmd`** (upgrades in place or installs side by side and offers to copy your saves).
+- **Stuck on "Resume Setup with the original Player media"?** Download `v0.1.9-beta`, extract it into a new folder, and run the new **`Setup.cmd`**. It moves the unfinished install aside and starts a fresh one.
 - **Saved pose corrections:** Pose corrections saved against pre-`v0.1.6` built-in models no longer load; re-create them on the updated models if needed. Your game saves are unaffected.
 
 ---
@@ -82,9 +83,9 @@ To reuse existing extracted game data, pass `-RetailFiles 'D:\Existing Local Dat
 
 ### Verify ZIP checksum
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.1.8-beta-win64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.1.9-beta-win64.zip'
 ```
-Compare against `LOD-HD-Player-v0.1.8-beta-SHA256SUMS.txt` (`3e7325ae4a7d9e33348c3888e6eef8d2f51d7ebdc7baa230e4b9b1dfd8f5bfc0`).
+Compare against `LOD-HD-Player-v0.1.9-beta-SHA256SUMS.txt` (`49710099511ba8f512232bd81d22f84e06b5b3fd31f524e474fc310edf68d5cd`).
 
 ### Manual save import
 ```powershell
@@ -95,9 +96,9 @@ Compare against `LOD-HD-Player-v0.1.8-beta-SHA256SUMS.txt` (`3e7325ae4a7d9e33348
 ```
 
 ### Troubleshooting
-- **`Canonical Ogg digest mismatch`:** Fixed in `v0.1.8-beta`. Download it, extract it into a new folder, and run `Setup.cmd` with the `files` folder you already have. If Setup still names an audio file, extract your discs again with this version.
+- **`Canonical Ogg digest mismatch`:** Fixed in `v0.1.8-beta`. Download the latest version, extract it into a new folder, and run `Setup.cmd` with the `files` folder you already have. If Setup still names an audio file, extract your discs again with this version.
 - **Profile mismatch:** Setup requires an exact NTSC-U version-5 retail profile (`114,307` files — four raw 2352-byte-sector `.bin` images or a matching extraction). The 41 converted music and voice files may differ slightly between PCs; Setup accepts them if they are complete, undamaged and the right length.
-- **Interrupted setup:** Keep the scratch diagnostic folder, rerun against the same install root, and pick a fresh `-NativeDestination` if the previous folder is occupied.
+- **Interrupted setup:** Run `Setup.cmd` again with the same install folder. `v0.1.9-beta` moves an unfinished install from an older version aside, as `<folder> (unfinished setup <date>)`, and deletes nothing. If the default folder for the extracted game files is taken, it uses a new name. Once the new install works and has any saves you want to keep, you can delete the `(unfinished setup <date>)` folder and any leftover `.hd-extraction-` folder beside it.
 - **Repair:** `Release-Manager.ps1 -Action Repair` preserves modified files; if it flags a modified managed file, move your copy aside before retrying.
 
 </details>
