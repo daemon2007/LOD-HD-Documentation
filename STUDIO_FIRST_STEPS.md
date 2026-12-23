@@ -1,6 +1,6 @@
 # First Steps in LOD Character Studio (`v0.4.0-beta`)
 
-> **Just want to play the HD game?** Use [**LOD HD Player (`v0.1.8-beta`)**](PLAYER_INSTALL.md) instead.
+> **Just want to play the HD game?** Use [**LOD HD Player (`v0.1.9-beta`)**](PLAYER_INSTALL.md) instead.
 
 **LOD Character Studio** (formerly HD Pose Studio) lets you inspect native PS1 actors, edit HD animations, check animation diagnostics with single-clip safe-fix preview, import **custom battle weapons and animated bows**, and import custom rigged 3D models for **all nine playable characters** — in **battle and outside battle (field)** (outside-battle weapons and wings remain the game's own). No previous Studio installation is required.
 
@@ -27,7 +27,7 @@
 
 You need:
 - [**`LOD-Character-Studio-v0.4.0-beta-companion-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-companion-win64.zip) (`109.7 MiB`)
-- Windows x64 **[Java 25](https://docs.aws.amazon.com/corretto/latest/corretto-25-ug/downloads-list.html)**, official **[Severed Chains 3.0.0 (Windows x64)](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/tag/release-3.0.0)**, your NTSC-U `files` folder or four `.bin` disc images, and **[LOD HD Player (`v0.1.6-beta` to `v0.1.8-beta`)](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.8-beta)** for HD mode *(Setup's prompt still prints `v0.1.6-beta` but accepts versions up to `v0.1.8-beta`; `v0.1.5-beta` and earlier are refused; without a Player, the Companion runs Native. If the Companion's Setup stops with `Canonical Ogg digest mismatch`, that is its older audio check, not your Player version; it needs a Studio update)*.
+- Windows x64 **[Java 25](https://docs.aws.amazon.com/corretto/latest/corretto-25-ug/downloads-list.html)**, official **[Severed Chains 3.0.0 (Windows x64)](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/tag/release-3.0.0)**, your NTSC-U `files` folder or four `.bin` disc images, and **[LOD HD Player (`v0.1.6-beta` to `v0.1.9-beta`)](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.9-beta)** for HD mode *(Setup's prompt still prints `v0.1.6-beta` but accepts versions up to `v0.1.9-beta`; `v0.1.5-beta` and earlier are refused; without a Player, the Companion runs Native. If the Companion's Setup stops with `Canonical Ogg digest mismatch`, that is its older audio check, not your Player version; it needs a Studio update)*.
 
 **Install & wire up:**
 1. Unzip the Companion ZIP into its own folder and double-click **`Setup.cmd`**. It auto-detects `%LOCALAPPDATA%\LOD HD Player\runtime` and installs to `%LOCALAPPDATA%\LOD HD Studio Companion 0.4.0` without modifying your Player.

@@ -1,4 +1,18 @@
-# LOD HD Player v0.1.8-beta (Latest Player Release)
+# LOD HD Player v0.1.9-beta (Latest Player Release)
+
+Published December 23, 2026 on **[LOD-HD-Player `v0.1.9-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.9-beta)** (engine commit `7472ec045274e3f1d066810abc047b7d43d2be30`, PR #37). It supersedes `v0.1.8-beta`.
+
+- **Setup can recover:** If an older Setup stopped partway, the new `Setup.cmd` moves the unfinished install aside, deletes nothing, and starts a fresh install. Disc and extraction errors now say what went wrong and what to do.
+- **Bug fixes:** Camera and scenery order in Hellena Prison, turning in cutscenes, see-through models on some graphics drivers, the "Too many items" screen, and map loading that could hang.
+- **Steadier play:** Unused pictures and models are freed from graphics memory. Saves and settings are written to a temporary file first, so a crash while saving leaves the previous save intact.
+- **Three HD farmers:** The first HD villagers. `Play Native.cmd` still shows the originals.
+- **Updating:** From `v0.1.5-beta` or later, run `Update.cmd`. From `v0.1.4-beta` or earlier, or if Setup never finished, download `v0.1.9-beta` and run `Setup.cmd`.
+- **Qualification summary:** `studioUnitTest` `163/163`, `releaseInfrastructureTest` `64/64`, `packagingChecksTest` `13/13`, `Test-SetupResume.ps1` `18/18`, `Test-PlayerUpdater.ps1` `20/20`. A clean install from four discs, recovery from an interrupted `v0.1.8-beta` Setup, and a save reloaded after a restart all passed. The `v0.1.8-beta → v0.1.9-beta` update was tested before release with a local copy.
+- **Known limits:** Not tested on an AMD PC. Only one of the three farmers has been seen in the game so far. `v0.1.8-beta` limits carry over. See [Known Limitations](KNOWN_LIMITATIONS.md).
+
+---
+
+# LOD HD Player v0.1.8-beta (superseded)
 
 Published December 21, 2026 on **[LOD-HD-Player `v0.1.8-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.8-beta)** (engine commit `bd3e12f2a5fcd5a3d3b0a82af29bc2ede594d013`). It supersedes `v0.1.7-beta`.
 
