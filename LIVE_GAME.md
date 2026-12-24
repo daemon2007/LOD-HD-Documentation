@@ -4,7 +4,7 @@ Live Game connects **LOD Character Studio** (formerly HD Pose Studio) to the **`
 
 ## Connect
 
-1. Start `Live Game.cmd` in the companion. With a Player `v0.1.6-beta` to `v0.1.9-beta` configured it runs in HD; without one it runs Native.
+1. Start `Live Game.cmd` in the companion. With a Player `v0.1.6-beta` to `v0.2.0-beta` configured it runs in HD; without one it runs Native.
 2. In Studio, open the **Live Game** tab and click **Connect**. Studio finds a single running game by itself; if several are running, it asks you to choose.
 
 **If Studio does not find the game:** set View to **Advanced**, expand **Live Game diagnostics** in the **Live Game** tab, paste the full path of this file into **Session file (optional)**, press Enter, then choose **Connect**:
