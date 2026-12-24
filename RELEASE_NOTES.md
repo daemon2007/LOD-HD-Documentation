@@ -1,4 +1,18 @@
-# LOD HD Player v0.1.9-beta (Latest Player Release)
+# LOD HD Player v0.2.0-beta (Latest Player Release)
+
+Published December 24, 2026 on **[LOD-HD-Player `v0.2.0-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.0-beta)** (engine commit `dc08c12979a292568b9914e55b3bba2b6c68d591`, PR #45). It supersedes `v0.1.9-beta`.
+
+- **HD Backgrounds window:** Eight switches for 45 mods of `qmqz`'s free 4K pack: backgrounds, HD menus and text, battle arenas, a 4K world map, and field, spell, boss and screen effects. All are off by default, and earlier choices are kept. The pack is a separate download.
+- **60 FPS battles (Experimental):** Smoother battles in Play HD, no pack needed. Off by default.
+- **Easier updates:** `Update.cmd` shows progress, continues after a dropped connection, says what is new and backs up your saves first. Play HD can tell you about a newer version, at most once a day; you can turn that off.
+- **22 more HD villagers:** 25 in total, with straighter standing poses. `Play Native.cmd` still shows the originals.
+- **Updating:** From `v0.1.5-beta` or later, run `Update.cmd`. The new update window appears from the next update on. From `v0.1.4-beta` or earlier, download `v0.2.0-beta` and run `Setup.cmd`.
+- **Qualification summary:** `studioUnitTest` `274/274`, `releaseInfrastructureTest` `96/96`, `packagingChecksTest` `13/13`. A clean install passed, and an update from `v0.1.9-beta` with a local copy kept saves, settings and mod choices unchanged. A nearly identical package with the same game engine was played by hand: saving and loading, 60 FPS battles and additions.
+- **Known limits:** Not tested on AMD or Intel graphics or Windows 10. Many of the pack's effects were tested only in staged scenes. See [Known Limitations](KNOWN_LIMITATIONS.md).
+
+---
+
+# LOD HD Player v0.1.9-beta (superseded)
 
 Published December 23, 2026 on **[LOD-HD-Player `v0.1.9-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.9-beta)** (engine commit `7472ec045274e3f1d066810abc047b7d43d2be30`, PR #37). It supersedes `v0.1.8-beta`.
 

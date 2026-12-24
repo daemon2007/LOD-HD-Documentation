@@ -1,6 +1,6 @@
 # Interactive Academy v27 Practice Setup
 
-**LOD Character Studio `v0.4.0-beta`** (formerly HD Pose Studio) bundles **Interactive Academy v27**, with updated offline lessons covering all nine playable characters, custom battle weapons/bows, single-clip animation diagnostics, and Companion HD play with Player `v0.1.6-beta` to `v0.1.9-beta`.
+**LOD Character Studio `v0.4.0-beta`** (formerly HD Pose Studio) bundles **Interactive Academy v27**, with updated offline lessons covering all nine playable characters, custom battle weapons/bows, single-clip animation diagnostics, and Companion HD play with Player `v0.1.6-beta` to `v0.2.0-beta`.
 
 *(Four screenshots in Academy v27 remain from `v0.3`: `blending.png`, `package-confirmed.png`, `live-session-box.png`, and `live-connected.png`.)*
 

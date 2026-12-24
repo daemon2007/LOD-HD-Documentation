@@ -1,6 +1,6 @@
-# Install and Play on Windows (`LOD HD Player v0.1.9-beta`)
+# Install and Play on Windows (`LOD HD Player v0.2.0-beta`)
 
-> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.1.9-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.9-beta)** and download [**`LOD-HD-Player-v0.1.9-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.9-beta/LOD-HD-Player-v0.1.9-beta-win64.zip) (`806.3 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play. *(Already on `v0.1.5-beta` or later? Just run `Update.cmd` in your existing install.)*
+> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.2.0-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.0-beta)** and download [**`LOD-HD-Player-v0.2.0-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.2.0-beta/LOD-HD-Player-v0.2.0-beta-win64.zip) (`844.4 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play. *(Already on `v0.1.5-beta` or later? Just run `Update.cmd` in your existing install.)*
 
 ---
 
@@ -16,13 +16,13 @@
 
 ## 2. Install (5 Steps)
 
-1. **Unzip** `LOD-HD-Player-v0.1.9-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
+1. **Unzip** `LOD-HD-Player-v0.2.0-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
 2. **Double-click `Setup.cmd`** and answer the prompts to select:
    - Your official Severed Chains 3.0.0 folder
    - Java 25 (if not detected automatically)
    - Your 4 disc `.bin` images (or your existing extracted `files` folder)
 3. **Wait for setup to finish.** By default, the Player installs to `%LOCALAPPDATA%\LOD HD Player`.
-4. *(Optional)* **Double-click `HD Backgrounds.cmd`** in your installed Player folder to configure `qmqz`'s external 4K field background pack (see Section 4 below).
+4. *(Optional)* **Double-click `HD Backgrounds.cmd`** in your installed Player folder to set up `qmqz`'s 4K pack or 60 FPS battles (see Section 4 below).
 5. **Play:** Double-click **`Play HD.cmd`** (or **`Play Native.cmd`** anytime to return to original PS1 models and backgrounds).
 
 > **Important notes for first-time players:**
@@ -33,27 +33,38 @@
 
 ## 3. Upgrading from an Earlier Beta
 
-- **From `v0.1.5-beta` or later:** Double-click **`Update.cmd`** inside your existing `%LOCALAPPDATA%\LOD HD Player` folder. It downloads `v0.1.9-beta`, verifies its SHA-256 checksum, and upgrades in place while preserving your saves, `scenery.json`, `scenery-trust/`, settings, and user files.
-- **From `v0.1.4-beta` or earlier:** Download [`LOD-HD-Player-v0.1.9-beta-win64.zip`](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.9-beta/LOD-HD-Player-v0.1.9-beta-win64.zip), extract it into a new folder, and run **`Setup.cmd`** (upgrades in place or installs side by side and offers to copy your saves).
-- **Stuck on "Resume Setup with the original Player media"?** Download `v0.1.9-beta`, extract it into a new folder, and run the new **`Setup.cmd`**. It moves the unfinished install aside and starts a fresh one.
+- **From `v0.1.5-beta` or later:** Double-click **`Update.cmd`** inside your existing `%LOCALAPPDATA%\LOD HD Player` folder. It downloads `v0.2.0-beta`, verifies its SHA-256 checksum, and upgrades in place while preserving your saves, `scenery.json`, `scenery-trust/`, settings, and user files.
+- **From `v0.1.4-beta` or earlier:** Download [`LOD-HD-Player-v0.2.0-beta-win64.zip`](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.2.0-beta/LOD-HD-Player-v0.2.0-beta-win64.zip), extract it into a new folder, and run **`Setup.cmd`** (upgrades in place or installs side by side and offers to copy your saves).
+- **Stuck on "Resume Setup with the original Player media"?** Download `v0.2.0-beta`, extract it into a new folder, and run the new **`Setup.cmd`**. It moves the unfinished install aside and starts a fresh one.
 - **Saved pose corrections:** Pose corrections saved against pre-`v0.1.6` built-in models no longer load; re-create them on the updated models if needed. Your game saves are unaffected.
 
 ---
 
-## 4. Optional 4K Field Backgrounds (Credit: `qmqz`)
+## 4. Optional 4K Pack and 60 FPS (Credit: `qmqz`)
 
-Optional 4K field background artwork is provided separately by **`qmqz`**. Both links below carry the same file:
+The 4K backgrounds, HD menus, battle arenas, 4K world map and effects are provided separately by **`qmqz`**. All three links carry the same file:
 
 - **Official download:** https://drive.google.com/drive/folders/1CxU0UhbBCANn4AnsIKWYmYQwGX2cTgZl
 - **Alternate download (approved by qmqz):** https://drive.google.com/file/d/116NG_674djfnOzG64J9LFJxvcxrS74uX/view
+- **Second alternate download (OneDrive, approved by qmqz):** https://1drv.ms/u/c/b3012d88a0f49a69/IQCChYJ-1MfYTKGD2Kwjxk19AUSH_IOK_4qnl7ZhiYafLEo?e=VddH4W
 
-1. Extract the pack to its own folder **outside** your Player installation. Do **not** copy its JARs into `state/mods`.
+1. Extract the pack to its own folder **outside** your Player installation. Do **not** copy its JARs into `state/mods`, and do not follow the pack's own `Install HD.txt`.
 2. Open **`HD Backgrounds.cmd`** beside `Play HD.cmd` in your installed Player folder.
-3. Paste the extracted folder path (or click **Browse**) and press Enter to scan the folder containing `mods`.
-4. Choose **General** (verified disc backgrounds) or **All verified**, adjust individual boxes as needed, and click **Save** (saving with no boxes checked turns backgrounds off).
-5. Launch **`Play HD.cmd`** to use your selection offline, or **`Play Native.cmd`** anytime for original PS1 models and backgrounds (no scenery properties or JARs are staged).
+3. Choose the extracted folder that contains `mods` and let the window check it.
+4. Turn on the switches you want, then click **Save**. Hover over a switch to read what it does. All are off at first:
+   - 4K backgrounds
+   - HD interface and menus
+   - Battle arenas
+   - 4K world map
+   - Field effects and props
+   - Battle spell and light effects
+   - Boss effects and some summons
+   - Battle screen effects and movies
+5. Launch **`Play HD.cmd`** to use your choices, or **`Play Native.cmd`** anytime for the original models and backgrounds.
 
-**Ten-fingerprint verification & security:** Player ships ten pinned SHA-256 fingerprints (and no pack data or JARs) in `runtime/scenery-seed.json`: `disc1_scenery`, `later_scenery`, `seles_village`, `seles_overlook`, `seles_parents`, `fletz_entrance`, `fletz_canal_bridge`, `fletz_crystal_shop`, `fletz_city`, and `donau_city`. Any module whose SHA-256 differs is flagged **Experimental** and requires explicit consent before loading. A changed JAR can execute arbitrary Java code with your Windows account permissions — only approve Experimental versions from a source you trust. The external pack has visible seams in some areas and significantly increases graphics memory (VRAM) usage.
+**60 FPS (Experimental)** is in the same window. It makes battles in Play HD smoother and needs no pack. It is off by default; turn it off again if you see problems.
+
+**Verification & security:** Player ships 45 pinned SHA-256 fingerprints, and no pack data or JARs, in `runtime/scenery-seed.json`. Any module whose SHA-256 differs is flagged **Experimental** and requires explicit consent before loading. A changed JAR can execute arbitrary Java code with your Windows account permissions, so only approve Experimental versions from a source you trust. The backgrounds have visible seams in some areas and use more graphics memory. The 4K world map uses about 1 GB more. More detail: [External Scenery Guide](https://github.com/daemon2007/LOD-HD-Player/blob/main/docs/external-scenery.md).
 
 ---
 
@@ -63,7 +74,7 @@ Optional 4K field background artwork is provided separately by **`qmqz`**. Both 
 | --- | --- |
 | Play with HD models & lighting enabled | `Play HD.cmd` |
 | Play with original PS1 models & backgrounds | `Play Native.cmd` |
-| Configure optional 4K field backgrounds | `HD Backgrounds.cmd` |
+| Set up the optional 4K pack and 60 FPS battles | `HD Backgrounds.cmd` |
 | Update in place to newer releases | `Update.cmd` |
 | Check / repair installed files | `Repair or Verify.cmd` |
 | Uninstall (keeps your saves & settings) | `Uninstall.cmd` |
@@ -83,9 +94,9 @@ To reuse existing extracted game data, pass `-RetailFiles 'D:\Existing Local Dat
 
 ### Verify ZIP checksum
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.1.9-beta-win64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.2.0-beta-win64.zip'
 ```
-Compare against `LOD-HD-Player-v0.1.9-beta-SHA256SUMS.txt` (`49710099511ba8f512232bd81d22f84e06b5b3fd31f524e474fc310edf68d5cd`).
+Compare against `LOD-HD-Player-v0.2.0-beta-SHA256SUMS.txt` (`c76c36e85b0ea44f9781dd79add7c4a3ee8097cf25310d953f6562a058842e2e`).
 
 ### Manual save import
 ```powershell
@@ -98,7 +109,7 @@ Compare against `LOD-HD-Player-v0.1.9-beta-SHA256SUMS.txt` (`49710099511ba8f5122
 ### Troubleshooting
 - **`Canonical Ogg digest mismatch`:** Fixed in `v0.1.8-beta`. Download the latest version, extract it into a new folder, and run `Setup.cmd` with the `files` folder you already have. If Setup still names an audio file, extract your discs again with this version.
 - **Profile mismatch:** Setup requires an exact NTSC-U version-5 retail profile (`114,307` files — four raw 2352-byte-sector `.bin` images or a matching extraction). The 41 converted music and voice files may differ slightly between PCs; Setup accepts them if they are complete, undamaged and the right length.
-- **Interrupted setup:** Run `Setup.cmd` again with the same install folder. `v0.1.9-beta` moves an unfinished install from an older version aside, as `<folder> (unfinished setup <date>)`, and deletes nothing. If the default folder for the extracted game files is taken, it uses a new name. Once the new install works and has any saves you want to keep, you can delete the `(unfinished setup <date>)` folder and any leftover `.hd-extraction-` folder beside it.
+- **Interrupted setup:** Run `Setup.cmd` again with the same install folder. `v0.1.9-beta` and later move an unfinished install from an older version aside, as `<folder> (unfinished setup <date>)`, and delete nothing. If the default folder for the extracted game files is taken, it uses a new name. Once the new install works and has any saves you want to keep, you can delete the `(unfinished setup <date>)` folder and any leftover `.hd-extraction-` folder beside it.
 - **Repair:** `Release-Manager.ps1 -Action Repair` preserves modified files; if it flags a modified managed file, move your copy aside before retrying.
 
 </details>
