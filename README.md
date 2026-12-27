@@ -18,21 +18,21 @@
 
 <br /><br />
 
-<sub><b>Official Project Handbook</b> &nbsp;·&nbsp; Player <b>v0.2.0-beta</b> &nbsp;·&nbsp; LOD Character Studio <b>v0.4.0-beta</b> &nbsp;·&nbsp; Built on <a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains">Severed Chains 3.0.0</a></sub><br />
+<sub><b>Official Project Handbook</b> &nbsp;·&nbsp; Player <b>v0.2.1-beta</b> &nbsp;·&nbsp; LOD Character Studio <b>v0.4.0-beta</b> &nbsp;·&nbsp; Built on <a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains">Severed Chains 3.0.0</a></sub><br />
 <sub>Unofficial, noncommercial community project. No original PS1 game assets are included.</sub>
 
 </div>
 
 <br />
 
-## What's New in `v0.2.0-beta`
+## What's New in `v0.2.1-beta`
 
-- **More of qmqz's free 4K pack:** a new **HD Backgrounds** window has eight switches for backgrounds, HD menus and text, battle arenas, a 4K world map and battle effects. All are off until you turn them on. The pack is a separate download.
-- **60 FPS battles (Experimental):** smoother battles in Play HD, no pack needed. Off by default.
-- **Easier updates:** `Update.cmd` shows progress, continues after a dropped connection and backs up your saves first. Play HD can tell you when a newer version is out.
-- **22 more HD villagers**, 25 in total, and they stand more naturally.
+- **Shortcuts:** Setup can add shortcuts for Play HD, Play Native and HD Backgrounds to your Desktop or Start menu. Already installed? `Update.cmd` asks you once.
+- **Open the Player folder:** Setup can open it for you when it finishes.
+- **Steadier HD Backgrounds window:** it no longer flickers when you scroll down and rest the mouse on a switch.
+- **Still new from `v0.2.0-beta`:** more of qmqz's free 4K pack (separate download) in the HD Backgrounds window, 60 FPS battles (Experimental), easier updates and 25 HD villagers.
 
-**Already installed?** Run `Update.cmd` (from `v0.1.5-beta` or later). [Full release notes](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.0-beta)
+**Already installed?** Run `Update.cmd` (from `v0.1.5-beta` or later). [Full release notes](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.1-beta)
 
 ---
 
@@ -66,10 +66,10 @@
 
 | Who You Are | Download | Repository |
 | --- | --- | --- |
-| **Player (just want to play HD)** | `LOD-HD-Player-v0.2.0-beta-win64.zip` (844.4 MiB) — or run `Update.cmd` from `v0.1.5-beta` or later | [LOD-HD-Player Releases](https://github.com/daemon2007/LOD-HD-Player/releases/latest) |
+| **Player (just want to play HD)** | `LOD-HD-Player-v0.2.1-beta-win64.zip` (844.5 MiB) — or run `Update.cmd` from `v0.1.5-beta` or later | [LOD-HD-Player Releases](https://github.com/daemon2007/LOD-HD-Player/releases/latest) |
 | **New Animator / Modder** | `LOD-Character-Studio-v0.4.0-beta-win64.zip` (63.4 MiB) + Kongol Starter Assets | [LOD-Studio](https://github.com/daemon2007/LOD-Studio/releases/latest) &amp; [LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets/releases) |
 | **Full 9-Character Animator** | Add Authoring Assets Part 1 &amp; 2 + local Option A battle timelines | [LOD-HD-Assets Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) |
-| **Live In-Game Previewer** | `LOD-Character-Studio-v0.4.0-beta-companion-win64.zip` (109.7 MiB, pairs with Player `v0.1.6-beta` to `v0.2.0-beta`) | [LOD-Studio Releases](https://github.com/daemon2007/LOD-Studio/releases/latest) |
+| **Live In-Game Previewer** | `LOD-Character-Studio-v0.4.0-beta-companion-win64.zip` (109.7 MiB, pairs with Player `v0.1.6-beta` to `v0.2.1-beta`) | [LOD-Studio Releases](https://github.com/daemon2007/LOD-Studio/releases/latest) |
 
 ---
 
@@ -77,7 +77,7 @@
 
 | Repository | Purpose | Latest |
 | --- | --- | --- |
-| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.2.0-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.0-beta) |
+| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.2.1-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.1-beta) |
 | **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** | LOD Character Studio (formerly HD Pose Studio): 9-character &amp; weapon importer, animation diagnostics &amp; Interactive Academy v27 | [`v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta) |
 | **[LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets)** | Starter packs, 9-character authoring rigs, weapons &amp; clip policy | [Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) |
 | **[LOD-HD-Documentation](https://github.com/daemon2007/LOD-HD-Documentation)** | Install guides, Academy onboarding, known limitations &amp; contributing | [Handbook](https://github.com/daemon2007/LOD-HD-Documentation) |
