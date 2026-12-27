@@ -21,7 +21,7 @@
    - Your official Severed Chains 3.0.0 folder
    - Java 25 (if not detected automatically)
    - Your 4 disc `.bin` images (or your existing extracted `files` folder)
-3. **Wait for setup to finish.** By default, the Player installs to `%LOCALAPPDATA%\LOD HD Player`. At the end, Setup asks whether you want shortcuts and whether to open the Player folder. Pressing Enter means no.
+3. **Wait for setup to finish.** By default, the Player installs to `%LOCALAPPDATA%\LOD HD Player`. At the end, Setup asks whether you want shortcuts (just press Enter for no) and whether to open the Player folder (press Enter for yes).
 4. *(Optional)* **Double-click `HD Backgrounds.cmd`** in your installed Player folder to set up `qmqz`'s 4K pack or 60 FPS battles (see Section 4 below).
 5. **Play:** Double-click **`Play HD.cmd`** (or **`Play Native.cmd`** anytime to return to original PS1 models and backgrounds).
 
