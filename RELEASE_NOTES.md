@@ -1,4 +1,18 @@
-# LOD HD Player v0.2.0-beta (Latest Player Release)
+# LOD HD Player v0.2.1-beta (Latest Player Release)
+
+Published December 27, 2026 on **[LOD-HD-Player `v0.2.1-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.1-beta)** (engine commit `49dec19341e2a89f07e4460efa2b69f4f45b879d`, PR #49). It supersedes `v0.2.0-beta`.
+
+- **Shortcuts:** Setup can add shortcuts for Play HD, Play Native and HD Backgrounds to your Desktop, your Start menu or both. It asks once, and Enter means no. If you already have Player, `Update.cmd` asks once instead.
+- **Open the Player folder:** Setup can open it for you when it finishes.
+- **HD Backgrounds window:** It no longer flickers when you scroll down and rest the mouse on a switch. In the older backup window, answering No to "Discard changes?" keeps your folder and choices.
+- **Groundwork for future HD bosses:** Nothing in the game looks different yet.
+- **Updating:** From `v0.1.5-beta` or later, run `Update.cmd`. From `v0.1.4-beta` or earlier, download `v0.2.1-beta` and run `Setup.cmd`.
+- **Qualification summary:** `studioUnitTest` `320/320`, `releaseInfrastructureTest` `97/97`, `packagingChecksTest` `13/13`. A clean install passed, and updates from `v0.2.0-beta` and `v0.1.9-beta` with a local copy kept saves, settings and mod choices unchanged. Staged battles looked the same as in `v0.2.0-beta`.
+- **Known limits:** Not tested on AMD or Intel graphics or Windows 10. See [Known Limitations](KNOWN_LIMITATIONS.md).
+
+---
+
+# LOD HD Player v0.2.0-beta (superseded)
 
 Published December 24, 2026 on **[LOD-HD-Player `v0.2.0-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.0-beta)** (engine commit `dc08c12979a292568b9914e55b3bba2b6c68d591`, PR #45). It supersedes `v0.1.9-beta`.
 

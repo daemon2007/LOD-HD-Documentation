@@ -1,6 +1,6 @@
-# Install and Play on Windows (`LOD HD Player v0.2.0-beta`)
+# Install and Play on Windows (`LOD HD Player v0.2.1-beta`)
 
-> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.2.0-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.0-beta)** and download [**`LOD-HD-Player-v0.2.0-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.2.0-beta/LOD-HD-Player-v0.2.0-beta-win64.zip) (`844.4 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play. *(Already on `v0.1.5-beta` or later? Just run `Update.cmd` in your existing install.)*
+> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.2.1-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.1-beta)** and download [**`LOD-HD-Player-v0.2.1-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.2.1-beta/LOD-HD-Player-v0.2.1-beta-win64.zip) (`844.5 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play. *(Already on `v0.1.5-beta` or later? Just run `Update.cmd` in your existing install.)*
 
 ---
 
@@ -16,12 +16,12 @@
 
 ## 2. Install (5 Steps)
 
-1. **Unzip** `LOD-HD-Player-v0.2.0-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
+1. **Unzip** `LOD-HD-Player-v0.2.1-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
 2. **Double-click `Setup.cmd`** and answer the prompts to select:
    - Your official Severed Chains 3.0.0 folder
    - Java 25 (if not detected automatically)
    - Your 4 disc `.bin` images (or your existing extracted `files` folder)
-3. **Wait for setup to finish.** By default, the Player installs to `%LOCALAPPDATA%\LOD HD Player`.
+3. **Wait for setup to finish.** By default, the Player installs to `%LOCALAPPDATA%\LOD HD Player`. At the end, Setup asks whether you want shortcuts and whether to open the Player folder. Pressing Enter means no.
 4. *(Optional)* **Double-click `HD Backgrounds.cmd`** in your installed Player folder to set up `qmqz`'s 4K pack or 60 FPS battles (see Section 4 below).
 5. **Play:** Double-click **`Play HD.cmd`** (or **`Play Native.cmd`** anytime to return to original PS1 models and backgrounds).
 
@@ -33,9 +33,9 @@
 
 ## 3. Upgrading from an Earlier Beta
 
-- **From `v0.1.5-beta` or later:** Double-click **`Update.cmd`** inside your existing `%LOCALAPPDATA%\LOD HD Player` folder. It downloads `v0.2.0-beta`, verifies its SHA-256 checksum, and upgrades in place while preserving your saves, `scenery.json`, `scenery-trust/`, settings, and user files.
-- **From `v0.1.4-beta` or earlier:** Download [`LOD-HD-Player-v0.2.0-beta-win64.zip`](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.2.0-beta/LOD-HD-Player-v0.2.0-beta-win64.zip), extract it into a new folder, and run **`Setup.cmd`** (upgrades in place or installs side by side and offers to copy your saves).
-- **Stuck on "Resume Setup with the original Player media"?** Download `v0.2.0-beta`, extract it into a new folder, and run the new **`Setup.cmd`**. It moves the unfinished install aside and starts a fresh one.
+- **From `v0.1.5-beta` or later:** Double-click **`Update.cmd`** inside your existing `%LOCALAPPDATA%\LOD HD Player` folder. It downloads `v0.2.1-beta`, verifies its SHA-256 checksum, and upgrades in place while preserving your saves, `scenery.json`, `scenery-trust/`, settings, and user files.
+- **From `v0.1.4-beta` or earlier:** Download [`LOD-HD-Player-v0.2.1-beta-win64.zip`](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.2.1-beta/LOD-HD-Player-v0.2.1-beta-win64.zip), extract it into a new folder, and run **`Setup.cmd`** (upgrades in place or installs side by side and offers to copy your saves).
+- **Stuck on "Resume Setup with the original Player media"?** Download `v0.2.1-beta`, extract it into a new folder, and run the new **`Setup.cmd`**. It moves the unfinished install aside and starts a fresh one.
 - **Saved pose corrections:** Pose corrections saved against pre-`v0.1.6` built-in models no longer load; re-create them on the updated models if needed. Your game saves are unaffected.
 
 ---
@@ -79,6 +79,8 @@ The 4K backgrounds, HD menus, battle arenas, 4K world map and effects are provid
 | Check / repair installed files | `Repair or Verify.cmd` |
 | Uninstall (keeps your saves & settings) | `Uninstall.cmd` |
 
+To add Desktop shortcuts later, open a Command Prompt in the Player folder and type `"Repair or Verify.cmd" -Shortcuts Desktop`, with the quotes. Use `StartMenu` or `Both` in place of `Desktop` if you prefer.
+
 ---
 
 <details>
@@ -94,9 +96,9 @@ To reuse existing extracted game data, pass `-RetailFiles 'D:\Existing Local Dat
 
 ### Verify ZIP checksum
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.2.0-beta-win64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.2.1-beta-win64.zip'
 ```
-Compare against `LOD-HD-Player-v0.2.0-beta-SHA256SUMS.txt` (`c76c36e85b0ea44f9781dd79add7c4a3ee8097cf25310d953f6562a058842e2e`).
+Compare against `LOD-HD-Player-v0.2.1-beta-SHA256SUMS.txt` (`9346edb5babe455414bd052896664828f570310489e5fc49fefa4bf2ff8341a6`).
 
 ### Manual save import
 ```powershell
