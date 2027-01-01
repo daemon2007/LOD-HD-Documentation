@@ -1,4 +1,12 @@
-# LOD HD Player v0.2.1-beta (Latest Player Release)
+# LOD HD Player v0.3.4-beta
+
+[US release](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.3.4-beta) · [中文版](https://github.com/daemon2007/LOD-HD-Player-Chinese/releases/tag/v0.3.4-beta)
+
+- Open **HD Backgrounds.cmd** to download, verify and install qmqz’s optional 4K pack. Choose a folder outside Player. Select it again to resume a download or reuse your ZIP. Save after verification.
+- **US edition** fixes Rose’s HD appearance on the Phantom Ship and keeps Rose, Shana and Kongol in HD in the Fueno bar.
+- **[Chinese edition](https://github.com/daemon2007/LOD-HD-Player-Chinese)** now checks the R2 mirror first and falls back to GitHub. US updates stay on GitHub.
+
+# LOD HD Player v0.2.1-beta (superseded)
 
 Published December 27, 2026 on **[LOD-HD-Player `v0.2.1-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.1-beta)** (engine commit `49dec19341e2a89f07e4460efa2b69f4f45b879d`, PR #49). It supersedes `v0.2.0-beta`.
 

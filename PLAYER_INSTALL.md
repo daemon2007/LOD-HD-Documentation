@@ -1,6 +1,6 @@
-# Install and Play on Windows (`LOD HD Player v0.2.1-beta`)
+# Install and Play on Windows (`LOD HD Player v0.3.4-beta`)
 
-> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.2.1-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.1-beta)** and download [**`LOD-HD-Player-v0.2.1-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.2.1-beta/LOD-HD-Player-v0.2.1-beta-win64.zip) (`844.5 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play. *(Already on `v0.1.5-beta` or later? Just run `Update.cmd` in your existing install.)*
+> **Only need one download from this project:** Go to **[LOD-HD-Player `v0.3.4-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.3.4-beta)** and download [**`LOD-HD-Player-v0.3.4-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.3.4-beta/LOD-HD-Player-v0.3.4-beta-win64.zip) (`1,092.9 MiB`). You do **not** need the source ZIPs or LOD Character Studio just to play. *(Already on `v0.1.5-beta` or later? Just run `Update.cmd` in your existing install.)*
 
 ---
 
@@ -16,7 +16,7 @@
 
 ## 2. Install (5 Steps)
 
-1. **Unzip** `LOD-HD-Player-v0.2.1-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
+1. **Unzip** `LOD-HD-Player-v0.3.4-beta-win64.zip` into its own writable folder (separate from your Severed Chains 3.0.0 folder).
 2. **Double-click `Setup.cmd`** and answer the prompts to select:
    - Your official Severed Chains 3.0.0 folder
    - Java 25 (if not detected automatically)
@@ -33,16 +33,18 @@
 
 ## 3. Upgrading from an Earlier Beta
 
-- **From `v0.1.5-beta` or later:** Double-click **`Update.cmd`** inside your existing `%LOCALAPPDATA%\LOD HD Player` folder. It downloads `v0.2.1-beta`, verifies its SHA-256 checksum, and upgrades in place while preserving your saves, `scenery.json`, `scenery-trust/`, settings, and user files.
-- **From `v0.1.4-beta` or earlier:** Download [`LOD-HD-Player-v0.2.1-beta-win64.zip`](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.2.1-beta/LOD-HD-Player-v0.2.1-beta-win64.zip), extract it into a new folder, and run **`Setup.cmd`** (upgrades in place or installs side by side and offers to copy your saves).
-- **Stuck on "Resume Setup with the original Player media"?** Download `v0.2.1-beta`, extract it into a new folder, and run the new **`Setup.cmd`**. It moves the unfinished install aside and starts a fresh one.
+- **From `v0.1.5-beta` or later:** Double-click **`Update.cmd`** inside your existing `%LOCALAPPDATA%\LOD HD Player` folder. It downloads `v0.3.4-beta`, verifies its SHA-256 checksum, and upgrades in place while preserving your saves, `scenery.json`, `scenery-trust/`, settings, and user files.
+- **From `v0.1.4-beta` or earlier:** Download [`LOD-HD-Player-v0.3.4-beta-win64.zip`](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.3.4-beta/LOD-HD-Player-v0.3.4-beta-win64.zip), extract it into a new folder, and run **`Setup.cmd`** (upgrades in place or installs side by side and offers to copy your saves).
+- **Stuck on "Resume Setup with the original Player media"?** Download `v0.3.4-beta`, extract it into a new folder, and run the new **`Setup.cmd`**. It moves the unfinished install aside and starts a fresh one.
 - **Saved pose corrections:** Pose corrections saved against pre-`v0.1.6` built-in models no longer load; re-create them on the updated models if needed. Your game saves are unaffected.
 
 ---
 
 ## 4. Optional 4K Pack and 60 FPS (Credit: `qmqz`)
 
-The 4K backgrounds, HD menus, battle arenas, 4K world map and effects are provided separately by **`qmqz`**. All three links carry the same file:
+The 4K backgrounds, HD menus, battle arenas, 4K world map and effects are provided separately by **`qmqz`**. Open **HD Backgrounds.cmd** to download, verify and install qmqz’s optional 4K pack. Choose a folder outside Player. Select it again to resume a download or reuse your ZIP. Save after verification.
+
+For manual installation, all three links carry the same file:
 
 - **Official download:** https://drive.google.com/drive/folders/1CxU0UhbBCANn4AnsIKWYmYQwGX2cTgZl
 - **Alternate download (approved by qmqz):** https://drive.google.com/file/d/116NG_674djfnOzG64J9LFJxvcxrS74uX/view
@@ -96,9 +98,9 @@ To reuse existing extracted game data, pass `-RetailFiles 'D:\Existing Local Dat
 
 ### Verify ZIP checksum
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.2.1-beta-win64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.3.4-beta-win64.zip'
 ```
-Compare against `LOD-HD-Player-v0.2.1-beta-SHA256SUMS.txt` (`9346edb5babe455414bd052896664828f570310489e5fc49fefa4bf2ff8341a6`).
+Compare against `LOD-HD-Player-v0.3.4-beta-SHA256SUMS.txt` (`485065e7e3e2c511272bb2d5195761f1343e54dc36f37119d0aea9d2a3e1abe8`).
 
 ### Manual save import
 ```powershell
