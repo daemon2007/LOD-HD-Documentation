@@ -1,10 +1,10 @@
 # Known Limitations & Community Beta QA
 
-This is an initial **Community Beta** (Windows x64). **LOD HD Player `v0.2.1-beta`** and **LOD Character Studio `v0.4.0-beta`** (formerly HD Pose Studio) were each checked on one existing Windows x64 machine; neither was tested on an entirely fresh Windows installation. Testing across diverse Windows setups, CPUs, GPUs, and drivers is part of **Community Beta QA**.
+This is an initial **Community Beta** (Windows x64). **LOD HD Player `v0.3.4-beta`** and **LOD Character Studio `v0.4.0-beta`** (formerly HD Pose Studio) were each checked on one existing Windows x64 machine; neither was tested on an entirely fresh Windows installation. Testing across diverse Windows setups, CPUs, GPUs, and drivers is part of **Community Beta QA**.
 
 If you hit a setup, startup, or rendering issue, please open a bug report with your Windows build, CPU/GPU, driver version, install path, and exact steps.
 
-## LOD HD Player (`v0.2.1-beta`)
+## LOD HD Player (`v0.3.4-beta`)
 
 - **Optional 4K field backgrounds (credit: `qmqz`):** External artwork downloaded separately ([official link](https://drive.google.com/drive/folders/1CxU0UhbBCANn4AnsIKWYmYQwGX2cTgZl) · [alternate link approved by qmqz](https://drive.google.com/file/d/116NG_674djfnOzG64J9LFJxvcxrS74uX/view) — both carry the same file) has **visible seams in some areas** and **significantly increases graphics memory (VRAM) usage** compared to native PS1 backgrounds. The pack's 4K world map uses about 1 GB more, and its battle arenas about 30 to 80 MB more. Modified JARs flagged **Experimental** can execute arbitrary Java code with your Windows account permissions. Hosted background catalog updates and revocation are deferred to a later release.
 - **4K pack effects lightly tested:** Many of the pack's field and battle effects were tested only in staged scenes and battles, not through the whole game. In those tests, boss effects showed no visible change, and an indoor wooden arena looked the same.
@@ -16,7 +16,7 @@ If you hit a setup, startup, or rendering issue, please open a bug report with y
 - **Unverified or unexercised cases:** Unarmed field **Miranda** was not reached during live review (unverified in-game); **Dragoon Dart** remains unexercised on V3.
 - **Unarmed outside-battle motion changes:** Outside battle, the eight characters besides Dart now follow the game's own native animations when unarmed (earlier hand-made idle, walk/run, and turn overrides no longer play on those forms). Armed forms and Meru's winged form look and move as before, so a character can move slightly differently when switching between armed and unarmed forms.
 - **Earlier saved pose corrections:** Pose corrections saved against pre-`v0.1.6` built-in models no longer load; re-create them on the updated models if needed. Game saves are unaffected.
-- **Updating from an earlier beta:** `v0.1.5-beta` and later can upgrade to `v0.2.1-beta` in place using `Update.cmd`. From `v0.1.4-beta` or earlier, download `v0.2.1-beta` and run `Setup.cmd`.
+- **Updating from an earlier beta:** `v0.1.5-beta` and later can upgrade to `v0.3.4-beta` in place using `Update.cmd`. From `v0.1.4-beta` or earlier, download `v0.3.4-beta` and run `Setup.cmd`.
 - **HD villagers:** 25 HD villagers replace some of the original ones. All other villagers use the original models.
 - **Native fallbacks by design:** HD models cover the **9 playable characters** in supported overworld scenes and normal battles, plus **Urobolus**, **cloaked Lloyd** (Hellena & Indels Castle), **Feyrbrand** (opening), **Kongol at Hoax**, **Fruegel** (outside battle), and **Emperor Doel** (first form in Black Castle). **Dragoon forms**, **scripted native battle cinematics**, **other enemies**, and certain unsupported story/costume variants intentionally fall back to native PS1 models.
 - **Known scene limits:**
