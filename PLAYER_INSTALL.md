@@ -100,7 +100,7 @@ To reuse existing extracted game data, pass `-RetailFiles 'D:\Existing Local Dat
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\LOD-HD-Player-v0.3.4-beta-win64.zip'
 ```
-Compare against `SHA256SUMS.txt` (`485065e7e3e2c511272bb2d5195761f1343e54dc36f37119d0aea9d2a3e1abe8`).
+Compare against `LOD-HD-Player-v0.3.4-beta-SHA256SUMS.txt` (`485065e7e3e2c511272bb2d5195761f1343e54dc36f37119d0aea9d2a3e1abe8`).
 
 ### Manual save import
 ```powershell
